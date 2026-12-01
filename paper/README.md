@@ -36,7 +36,7 @@ find out whether something has drifted.
 
 Then run the notebooks in order, or run `06` alone. No path editing is needed.
 
-## What ships here
+## Folder Structure
 
 All inputs are bundled, so the notebooks run end to end with no external data.
 
@@ -60,15 +60,13 @@ so the alignment can be re-derived rather than taken on trust.
 
 ## Status
 
-All ten notebooks execute cleanly and are committed with their outputs.
-Notebook 06 reports **221/221 checks passed** (99 original, 122 camera-ready),
-and the strict audit in notebook 10 reports **566 PASS and 3 n/a** over 569
-entries. Full run of notebook 06: about 3.5 minutes on a laptop CPU.
+All nine notebooks execute cleanly and are committed with their outputs.
+Notebook 06 reports **221/221 checks passed** (99 original, 122 camera-ready). Full run of notebook 06: about 3.5 minutes on a laptop CPU.
 
 The ablation itself was trained on Kaggle GPUs and is not rerun here; its
 predictions are bundled, and everything computed from them is reproduced.
 
-## Three things that are easy to get wrong
+## Things to keep in mind
 
 **The metric is the macro-average of per-language CER**, not a
 character-weighted micro-average. The two differ by about a point on Task 1.
@@ -104,49 +102,6 @@ of every published number to its convention.
 One labelled exception: the composed-grapheme count in Section 6 is NFC by
 construction, since it is a claim about composed forms. It is reported next to
 the NFD figure, never instead of it.
-
-## The strict audit (notebook 10)
-
-`paper_audit.py` lists every number printed in the paper with its LaTeX
-location, and notebook 10 recomputes each one. A number passes only if the
-recomputed value rounds to exactly what is printed. Notebook 06's tolerances
-were set per check and in places allowed the last printed digit to differ;
-the audit closes that gap and is the authority on whether the text matches the
-code.
-
-Against the camera-ready text the audit gives **566 PASS and 3 n/a** (569
-entries, including corpus provenance checks); nothing fails. Against the
-accepted version it had found 17 errors, all corrected in the camera-ready and
-listed in `NUMBER_LEDGER.md`. The corpus provenance entries were verified
-against the raw training data on Kaggle with `kaggle_verify_corpus.py`; its
-output is committed as `data/corpus_stats.json`.
-
-The last cell of notebook 10 optionally checks that every audited value
-actually appears in the LaTeX source. Set `LP4FM_TEX_DIR` to the folder with
-the camera-ready `.tex` files to run it; otherwise it is skipped. The four
-values it reports as absent (the per-task test line counts and the 33.3 behind
-"just under a third") are internal quantities, not printed numbers.
-
-## Camera-ready corrections recorded here
-
-* **CTC's alphabet.** An earlier note said CTC might be unable to emit the
-  dot-above characters. All three systems' outputs are always NFD, and CTC
-  emits the combining dot above once and the combining acute three times, so
-  both marks are in its output alphabet. Every dot-above and acute grapheme is
-  representable by all three systems; the macron is never emitted by any
-  system, so CTC's support for it is unconfirmed.
-* **The disagreement framing in §7.2.** Under minimum pairwise distance the
-  submitted combiner's gains concentrate where two outputs agree; under mean
-  or maximum distance it gains in every band. The minority-correct test
-  (notebook 07, section 3) replaces it.
-* **Vocabulary as the cause of AR-ADAPT's advantage.** Under controlled
-  conditions the general vocabulary is the worst of the three (notebook 09).
-
-## Null results recorded here
-
-Notebook 03 documents a per-glyph error analysis that does not replicate. It is
-kept because it is the reason the paper claims no causal link between
-vocabulary coverage and individual character errors:
 
 - the glyphs proposed as a control occur zero times in training and in test;
 - pooled across the treatment set the difference is -0.7 points and reverses
