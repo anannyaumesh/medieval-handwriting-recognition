@@ -1,0 +1,5123 @@
+[
+ {
+  "loc": "section3.tex:13",
+  "what": "raw training lines",
+  "printed": "151,225",
+  "value": 151225.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:13",
+  "what": "manuscripts",
+  "printed": "300",
+  "value": 300.0,
+  "kind": "corpus",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:14",
+  "what": "pages (page images, one ALTO file each)",
+  "printed": "2,236",
+  "value": 2236.0,
+  "kind": "corpus",
+  "note": "2,236 page images and 2,236 XML files; one page has no text lines, so 2,235 pages contribute lines",
+  "status": "PASS"
+ },
+ {
+  "loc": "data provenance",
+  "what": "every page image has one XML file",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:16",
+  "what": "lines after filtering",
+  "printed": "146,518",
+  "value": 146518.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "data provenance",
+  "what": "corpus re-read: raw lines",
+  "printed": "151,225",
+  "value": 151225.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "data provenance",
+  "what": "corpus re-read: kept lines",
+  "printed": "146,518",
+  "value": 146518.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "data provenance",
+  "what": "corpus re-read: characters (NFC, case-folded)",
+  "printed": "5,338,630",
+  "value": 5338630.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "data provenance",
+  "what": "corpus re-read: distinct symbols (NFC, case-folded)",
+  "printed": "242",
+  "value": 242.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "data provenance",
+  "what": "corpus re-read: per-language kept lines match committed counts",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:16",
+  "what": "training characters, NFD",
+  "printed": "5,433,923",
+  "value": 5433923.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:16",
+  "what": "distinct symbols, NFD",
+  "printed": "180",
+  "value": 180.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:16",
+  "what": "Romance languages in training",
+  "printed": "8",
+  "value": 8.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:17",
+  "what": "French lines (raw, before filtering)",
+  "printed": "58,002",
+  "value": 58002.0,
+  "kind": "corpus",
+  "note": "the sentence presents raw counts after giving the filtered total; filtered: 56,363",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:17",
+  "what": "Latin lines (raw, before filtering)",
+  "printed": "48,162",
+  "value": 48162.0,
+  "kind": "corpus",
+  "note": "filtered: 45,461",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:17",
+  "what": "French + Latin share of raw corpus (%)",
+  "printed": "70",
+  "value": 70.2026781286163,
+  "kind": "corpus",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:18",
+  "what": "Castilian share of raw corpus (%)",
+  "printed": "22",
+  "value": 22.354108117044138,
+  "kind": "corpus",
+  "note": "of the filtered corpus it is 23.0%",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:19",
+  "what": "remaining five languages, 'under 8' (%)",
+  "printed": "8",
+  "value": 7.44321375433956,
+  "kind": "lt",
+  "note": "raw and filtered corpus both under 8%",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:37",
+  "what": "Spanish share of in-family lines (%)",
+  "printed": "20",
+  "value": 19.683257918552037,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:38",
+  "what": "Spanish carries 'a third of the score' (one of three in-family languages)",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex / appendix",
+  "what": "task_1 test lines",
+  "printed": "4862",
+  "value": 4862.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex / appendix",
+  "what": "task_2 test lines",
+  "printed": "904",
+  "value": 904.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex / appendix",
+  "what": "task_3 test lines",
+  "printed": "1293",
+  "value": 1293.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "abstract.tex:5",
+  "what": "general vocabulary size",
+  "printed": "50,265",
+  "value": 50265.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "abstract.tex:6",
+  "what": "corpus vocabulary size",
+  "printed": "1,000",
+  "value": 1000.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:27",
+  "what": "size ratio, 'a factor of fifty'",
+  "printed": "50",
+  "value": 50.265,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:58",
+  "what": "AR-ADAPT hypotheses per line (5 models x 3 TTA)",
+  "printed": "15",
+  "value": null,
+  "kind": "config",
+  "note": "inference/04-tta-beam-speacing-inference.py: --model_paths x5, --n_augmentations 3",
+  "status": "n/a"
+ },
+ {
+  "loc": "section3.tex:63",
+  "what": "AR-CORPUS decoder layers",
+  "printed": "6",
+  "value": null,
+  "kind": "config",
+  "note": "training/03-train-custom-bpe.py: DECODER_LAYERS = 6",
+  "status": "n/a"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_1 AR-ADAPT CER",
+  "printed": "9.43",
+  "value": 9.434618243229366,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_1 AR-ADAPT WER",
+  "printed": "31.2",
+  "value": 31.16356755309953,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_1 AR-CORPUS CER",
+  "printed": "10.18",
+  "value": 10.17879508400637,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_1 AR-CORPUS WER",
+  "printed": "32.6",
+  "value": 32.60655856698803,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_1 CTC CER",
+  "printed": "12.96",
+  "value": 12.964042100431325,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_1 CTC WER",
+  "printed": "41.0",
+  "value": 40.98791149979481,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_2 AR-ADAPT CER",
+  "printed": "9.86",
+  "value": 9.862342070526116,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_2 AR-ADAPT WER",
+  "printed": "36.0",
+  "value": 36.049573973663826,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_2 AR-CORPUS CER",
+  "printed": "10.79",
+  "value": 10.792633100760577,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_2 AR-CORPUS WER",
+  "printed": "38.5",
+  "value": 38.52827265685515,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_2 CTC CER",
+  "printed": "12.87",
+  "value": 12.873216418379533,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_2 CTC WER",
+  "printed": "46.3",
+  "value": 46.32068164213788,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_3 AR-ADAPT CER",
+  "printed": "30.96",
+  "value": 30.96113175779726,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_3 AR-ADAPT WER",
+  "printed": "86.0",
+  "value": 85.95739471106758,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_3 AR-CORPUS CER",
+  "printed": "30.22",
+  "value": 30.221957579615218,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_3 AR-CORPUS WER",
+  "printed": "84.5",
+  "value": 84.51273261508325,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_3 CTC CER",
+  "printed": "27.17",
+  "value": 27.166704309796113,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:20-22",
+  "what": "task_3 CTC WER",
+  "printed": "80.4",
+  "value": 80.36238981390792,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:65",
+  "what": "AR-CORPUS weaker than AR-ADAPT in-family and zero-shot, not cross-family",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section3.tex:71",
+  "what": "CTC strongest cross-family",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:34 / appendix.tex:39-41",
+  "what": "task_1 best single CER",
+  "printed": "9.43",
+  "value": 9.434618243229366,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:34 / appendix.tex:39-41",
+  "what": "task_1 oracle CER",
+  "printed": "6.80",
+  "value": 6.801001367388721,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:34 / abstract / intro / fig",
+  "what": "task_1 relative headroom",
+  "printed": "27.9",
+  "value": 27.91439789024455,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:34 / appendix.tex:39-41",
+  "what": "task_2 best single CER",
+  "printed": "9.86",
+  "value": 9.862342070526116,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:34 / appendix.tex:39-41",
+  "what": "task_2 oracle CER",
+  "printed": "7.02",
+  "value": 7.021182978188446,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:34 / abstract / intro / fig",
+  "what": "task_2 relative headroom",
+  "printed": "28.8",
+  "value": 28.80815806246017,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:34 / appendix.tex:39-41",
+  "what": "task_3 best single CER",
+  "printed": "27.17",
+  "value": 27.166704309796113,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:34 / appendix.tex:39-41",
+  "what": "task_3 oracle CER",
+  "printed": "24.68",
+  "value": 24.68020450485596,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:34 / abstract / intro / fig",
+  "what": "task_3 relative headroom",
+  "printed": "9.2",
+  "value": 9.152747335802294,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:61",
+  "what": "joint error French",
+  "printed": "42.8",
+  "value": 42.76109367996414,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:61",
+  "what": "joint error Latin",
+  "printed": "77.1",
+  "value": 77.06093189964157,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:62",
+  "what": "joint error Spanish",
+  "printed": "77.4",
+  "value": 77.4294670846395,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:62",
+  "what": "joint error Occitan",
+  "printed": "77.3",
+  "value": 77.32300884955751,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:62 / abstract / s6 / s7",
+  "what": "joint error Czech",
+  "printed": "99.6",
+  "value": 99.61330239752513,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:64",
+  "what": "lowest pairwise joint error, Czech (exceeds)",
+  "printed": "99.6",
+  "value": 99.61330239752513,
+  "kind": "ge",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:64 / s6",
+  "what": "Czech lines exactly right by any component",
+  "printed": "5",
+  "value": 5.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:74 / appendix",
+  "what": "in-family lines with >=1 exact (%)",
+  "printed": "38.6",
+  "value": 38.6055121349239,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:40",
+  "what": "zero-shot lines with >=1 exact (%)",
+  "printed": "22.7",
+  "value": 22.676991150442475,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:41 / fig",
+  "what": "cross-family lines with >=1 exact (%)",
+  "printed": "0.39",
+  "value": 0.3866976024748647,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:79",
+  "what": "task_1 oracle picks AR-ADAPT (%)",
+  "printed": "62.7",
+  "value": 62.690250925545044,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:79",
+  "what": "task_1 oracle picks AR-CORPUS (%)",
+  "printed": "21.1",
+  "value": 21.143562320032906,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:79",
+  "what": "task_1 oracle picks CTC (%)",
+  "printed": "16.2",
+  "value": 16.16618675442205,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:80",
+  "what": "task_3 oracle picks CTC (%)",
+  "printed": "42.3",
+  "value": 42.3047177107502,
+  "kind": "num",
+  "note": "printed in descending order without naming systems",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:80",
+  "what": "task_3 oracle picks AR-ADAPT (%)",
+  "printed": "31.9",
+  "value": 31.863882443928848,
+  "kind": "num",
+  "note": "printed in descending order without naming systems",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:80",
+  "what": "task_3 oracle picks AR-CORPUS (%)",
+  "printed": "25.8",
+  "value": 25.831399845320956,
+  "kind": "num",
+  "note": "printed in descending order without naming systems",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex:51",
+  "what": "shared-task Occitan baseline",
+  "printed": "7.92",
+  "value": null,
+  "kind": "external",
+  "note": "cited from the shared task",
+  "status": "n/a"
+ },
+ {
+  "loc": "section4.tex:50-52",
+  "what": "Occitan oracle below 7.92, no component or the submitted system reaches it",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:33",
+  "what": "distinct training characters",
+  "printed": "180",
+  "value": 180.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:35",
+  "what": "characters the general vocabulary fragments",
+  "printed": "104",
+  "value": 104.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:35",
+  "what": "share of training characters fragmented (%)",
+  "printed": "4.6",
+  "value": 4.625645229054589,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:36",
+  "what": "training mass atomic, corpus (%)",
+  "printed": "99.8",
+  "value": 99.79710790896374,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:36",
+  "what": "training mass atomic, general (%)",
+  "printed": "95.4",
+  "value": 95.37435477094542,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "french atomic coverage, general",
+  "printed": "97.96",
+  "value": 97.95989319686265,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "french atomic coverage, corpus",
+  "printed": "99.93",
+  "value": 99.93046670745953,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "french general-only atomic",
+  "printed": "0.00",
+  "value": 0.0,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "french corpus-only atomic",
+  "printed": "1.97",
+  "value": 1.9705735105968738,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "latin atomic coverage, general",
+  "printed": "90.22",
+  "value": 90.22388882761663,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "latin atomic coverage, corpus",
+  "printed": "99.33",
+  "value": 99.33164221903607,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "latin general-only atomic",
+  "printed": "0.24",
+  "value": 0.2382265357891254,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "latin corpus-only atomic",
+  "printed": "9.35",
+  "value": 9.345979927208559,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "spanish atomic coverage, general",
+  "printed": "94.61",
+  "value": 94.61097808626072,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "spanish atomic coverage, corpus",
+  "printed": "99.59",
+  "value": 99.58779134968023,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "spanish general-only atomic",
+  "printed": "0.05",
+  "value": 0.048495135331737035,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "spanish corpus-only atomic",
+  "printed": "5.03",
+  "value": 5.025308398751251,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "occitan atomic coverage, general",
+  "printed": "96.97",
+  "value": 96.9726971554777,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "occitan atomic coverage, corpus",
+  "printed": "99.70",
+  "value": 99.70298160770724,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "occitan general-only atomic",
+  "printed": "0.00",
+  "value": 0.003807928106317353,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "occitan corpus-only atomic",
+  "printed": "2.73",
+  "value": 2.734092380335859,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "czech atomic coverage, general",
+  "printed": "95.29",
+  "value": 95.29490520477204,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "czech atomic coverage, corpus",
+  "printed": "99.61",
+  "value": 99.60551796686352,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "czech general-only atomic",
+  "printed": "0.01",
+  "value": 0.00717240060248165,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:87-91",
+  "what": "czech corpus-only atomic",
+  "printed": "4.32",
+  "value": 4.317785162693954,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:47 / intro",
+  "what": "corpus coverage, lowest (%)",
+  "printed": "99.3",
+  "value": 99.33164221903607,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:47",
+  "what": "corpus coverage, highest (%)",
+  "printed": "99.9",
+  "value": 99.93046670745953,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:48 / intro",
+  "what": "general coverage, lowest (%)",
+  "printed": "90.2",
+  "value": 90.22388882761663,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:48 / intro",
+  "what": "general coverage, highest (%)",
+  "printed": "98.0",
+  "value": 97.95989319686265,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:49",
+  "what": "corpus-only atomic, lowest (%)",
+  "printed": "2.0",
+  "value": 1.9705735105968738,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:50 / s5:58",
+  "what": "corpus-only atomic, highest (Latin) (%)",
+  "printed": "9.3",
+  "value": 9.345979927208559,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:50",
+  "what": "general-only atomic 'never exceeds' (%)",
+  "printed": "0.25",
+  "value": 0.2382265357891254,
+  "kind": "le",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:59",
+  "what": "Latin abbreviation density (%)",
+  "printed": "5.5",
+  "value": 5.516526979941614,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex:60",
+  "what": "next-highest abbreviation density (%)",
+  "printed": "2.6",
+  "value": 2.6399075655581234,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "french fertility NFD general",
+  "printed": "0.389",
+  "value": 0.388635122098632,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "french fertility NFD corpus",
+  "printed": "0.417",
+  "value": 0.4165300975161849,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "french fertility NFC general",
+  "printed": "0.390",
+  "value": 0.38970244221951905,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "french fertility NFC corpus",
+  "printed": "0.426",
+  "value": 0.42572751941611303,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "latin fertility NFD general",
+  "printed": "0.565",
+  "value": 0.5650814577643846,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "latin fertility NFD corpus",
+  "printed": "0.525",
+  "value": 0.5247763442885394,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "latin fertility NFC general",
+  "printed": "0.567",
+  "value": 0.5670633143124233,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "latin fertility NFC corpus",
+  "printed": "0.573",
+  "value": 0.5728085379866399,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "spanish fertility NFD general",
+  "printed": "0.475",
+  "value": 0.47475635486787904,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "spanish fertility NFD corpus",
+  "printed": "0.473",
+  "value": 0.472520847985532,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "spanish fertility NFC general",
+  "printed": "0.473",
+  "value": 0.4727328431372549,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "spanish fertility NFC corpus",
+  "printed": "0.495",
+  "value": 0.49471507352941174,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "occitan fertility NFD general",
+  "printed": "0.424",
+  "value": 0.4242252812873216,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "occitan fertility NFD corpus",
+  "printed": "0.456",
+  "value": 0.4555283173046703,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "occitan fertility NFC general",
+  "printed": "0.426",
+  "value": 0.42611563956991977,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "occitan fertility NFC corpus",
+  "printed": "0.469",
+  "value": 0.4693456817533065,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "czech fertility NFD general",
+  "printed": "0.515",
+  "value": 0.5148142824877318,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "czech fertility NFD corpus",
+  "printed": "0.628",
+  "value": 0.628339116686857,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "czech fertility NFC general",
+  "printed": "0.504",
+  "value": 0.5044632444925047,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility table",
+  "what": "czech fertility NFC corpus",
+  "printed": "0.673",
+  "value": 0.67332442804741,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix, fertility caption",
+  "what": "Latin and Spanish orderings reverse between NFD and NFC",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.1% Occitan mass (%)",
+  "printed": "0.92",
+  "value": 0.9177195298258847,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.1% Czech mass (%)",
+  "printed": "8.92",
+  "value": 8.917315155123914,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.1% ratio",
+  "printed": "9.7",
+  "value": 9.716819644031942,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.05% Occitan mass (%)",
+  "printed": "0.43",
+  "value": 0.427431013891508,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.05% Czech mass (%)",
+  "printed": "8.89",
+  "value": 8.886516231032996,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.05% ratio",
+  "printed": "20.8",
+  "value": 20.790527458750574,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.01% Occitan mass (%)",
+  "printed": "0.33",
+  "value": 0.3300018857250613,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.01% Czech mass (%)",
+  "printed": "0.32",
+  "value": 0.32236207215161283,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.01% ratio",
+  "printed": "1.0",
+  "value": 0.9768491820685731,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.001% Occitan mass (%)",
+  "printed": "0.01",
+  "value": 0.012571500408573763,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.001% Czech mass (%)",
+  "printed": "0.31",
+  "value": 0.31004250251524546,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.001% ratio",
+  "printed": "24.7",
+  "value": 24.662330862575203,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.0001% Occitan mass (%)",
+  "printed": "0.01",
+  "value": 0.009428625306430322,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.0001% Czech mass (%)",
+  "printed": "0.31",
+  "value": 0.31004250251524546,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:126-130",
+  "what": "floor <0.0001% ratio",
+  "printed": "32.9",
+  "value": 32.88310781676694,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:131 / s6:39 / abstract",
+  "what": "absent mass Czech (%)",
+  "printed": "0.31",
+  "value": 0.3079892409091842,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:131 / abstract",
+  "what": "absent mass Occitan (%)",
+  "printed": "0.0063",
+  "value": 0.006285750204286881,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:131",
+  "what": "absent mass Occitan, table (%)",
+  "printed": "0.006",
+  "value": 0.006285750204286881,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:131 / s6:40",
+  "what": "absence ratio",
+  "printed": "49.0",
+  "value": 48.99800833624212,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:34, 135",
+  "what": "Czech exceeds Occitan at every floor except 0.01%",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:41",
+  "what": "composed graphemes absent",
+  "printed": "14",
+  "value": 14.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:42 / s6:98",
+  "what": "composed absent mass (%)",
+  "printed": "1.63",
+  "value": 1.6305154464304645,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:43 / s6:98",
+  "what": "no system emits any absent character, NFD or composed",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:46-48",
+  "what": "the eight listed graphemes are the top eight by mass",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:48",
+  "what": "the eight carry 'most' of the composed mass (%)",
+  "printed": "50",
+  "value": 98.8296488946684,
+  "kind": "gt",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:49",
+  "what": "TV distance Occitan",
+  "printed": "0.087",
+  "value": 0.08703122204813744,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:49",
+  "what": "TV distance Czech",
+  "printed": "0.196",
+  "value": 0.1958946845497916,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:176",
+  "what": "letters with >=200 Czech occurrences",
+  "printed": "21",
+  "value": 21.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:57-65 / appendix.tex:82-85",
+  "what": "training frequency w (%)",
+  "printed": "0.0117",
+  "value": 0.011685848327258226,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:58-60 / appendix",
+  "what": "Czech error w (%)",
+  "printed": "91.8",
+  "value": 91.75582127123977,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:82-85 / s6:93-95",
+  "what": "Czech share w (%)",
+  "printed": "3.26",
+  "value": 3.262632692031292,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:82-85 / s6:57-60",
+  "what": "Czech/training ratio w",
+  "printed": "279",
+  "value": 279.19519410678356,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:57-65 / appendix.tex:82-85",
+  "what": "training frequency k (%)",
+  "printed": "0.0227",
+  "value": 0.02272759477821088,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:58-60 / appendix",
+  "what": "Czech error k (%)",
+  "printed": "87.8",
+  "value": 87.81942078364565,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:82-85 / s6:93-95",
+  "what": "Czech share k (%)",
+  "printed": "2.41",
+  "value": 2.410529125515882,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:82-85 / s6:57-60",
+  "what": "Czech/training ratio k",
+  "printed": "106",
+  "value": 106.06177860170557,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:57-65 / appendix.tex:82-85",
+  "what": "training frequency z (%)",
+  "printed": "0.3576",
+  "value": 0.3576237646356049,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:58-60 / appendix",
+  "what": "Czech error z (%)",
+  "printed": "46.0",
+  "value": 45.99906410856341,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:82-85 / s6:93-95",
+  "what": "Czech share z (%)",
+  "printed": "4.39",
+  "value": 4.387820052152844,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:82-85 / s6:57-60",
+  "what": "Czech/training ratio z",
+  "printed": "12.3",
+  "value": 12.269374929889642,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:57-65 / appendix.tex:82-85",
+  "what": "training frequency y (%)",
+  "printed": "0.4001",
+  "value": 0.4000792797395178,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:58-60 / appendix",
+  "what": "Czech error y (%)",
+  "printed": "7.9",
+  "value": 7.933081489476525,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:82-85 / s6:93-95",
+  "what": "Czech share y (%)",
+  "printed": "3.80",
+  "value": 3.804693756031456,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:82-85 / s6:57-60",
+  "what": "Czech/training ratio y",
+  "printed": "9.5",
+  "value": 9.509849544091868,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:64",
+  "what": "z training frequency, text (%)",
+  "printed": "0.358",
+  "value": 0.3576237646356049,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:65",
+  "what": "y training frequency, text (%)",
+  "printed": "0.400",
+  "value": 0.4000792797395178,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:61",
+  "what": "z is the next-lowest-frequency letter after w and k",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:62",
+  "what": "z vs k training frequency, 'nearly sixteen times'",
+  "printed": "16",
+  "value": 15.735222672064777,
+  "kind": "num",
+  "note": "15.7: rounds to 16; 'nearly sixteen times' or 'over fifteen times' is exact",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:66-68",
+  "what": "training frequency c (%)",
+  "printed": "3.00",
+  "value": 3.0028397531580775,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:66-68",
+  "what": "Czech error c (%)",
+  "printed": "36.3",
+  "value": 36.334144363341444,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:66-68",
+  "what": "training frequency d (%)",
+  "printed": "3.02",
+  "value": 3.0171940235443158,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:66-68",
+  "what": "Czech error d (%)",
+  "printed": "3.1",
+  "value": 3.0901287553648067,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:66-68",
+  "what": "training frequency n (%)",
+  "printed": "5.03",
+  "value": 5.030306833571252,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:66-68",
+  "what": "Czech error n (%)",
+  "printed": "27.7",
+  "value": 27.7148253068933,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:66-68",
+  "what": "training frequency e (%)",
+  "printed": "10.82",
+  "value": 10.81846393480364,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:66-68",
+  "what": "Czech error e (%)",
+  "printed": "3.2",
+  "value": 3.237334454488123,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:69",
+  "what": "error ratios across the three pairs, lowest ('six')",
+  "printed": "6",
+  "value": 5.798385428106666,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:69",
+  "what": "error ratios across the three pairs, highest ('twelve')",
+  "printed": "12",
+  "value": 11.758132828692439,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:91",
+  "what": "z versus y error, 'almost sixfold'",
+  "printed": "6",
+  "value": 5.798385428106666,
+  "kind": "lt",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure plots exactly the 21 letters",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point e: training %",
+  "printed": "10.8185",
+  "value": 10.81846393480364,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point e: error %",
+  "printed": "3.2",
+  "value": 3.237334454488123,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point a: training %",
+  "printed": "7.0633",
+  "value": 7.0632947872099034,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point a: error %",
+  "printed": "5.9",
+  "value": 5.885959534028204,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point i: training %",
+  "printed": "7.1165",
+  "value": 7.116534408014247,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point i: error %",
+  "printed": "18.1",
+  "value": 18.143459915611814,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point o: training %",
+  "printed": "5.6477",
+  "value": 5.647724489287022,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point o: error %",
+  "printed": "6.0",
+  "value": 5.951940850277264,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point s: training %",
+  "printed": "6.3304",
+  "value": 6.330362060706419,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point s: error %",
+  "printed": "4.7",
+  "value": 4.71847739888977,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point t: training %",
+  "printed": "5.2607",
+  "value": 5.260748082002634,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point t: error %",
+  "printed": "16.9",
+  "value": 16.91457713557161,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point n: training %",
+  "printed": "5.0303",
+  "value": 5.030306833571252,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point n: error %",
+  "printed": "27.7",
+  "value": 27.7148253068933,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point l: training %",
+  "printed": "3.9801",
+  "value": 3.9800527169781392,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point l: error %",
+  "printed": "7.8",
+  "value": 7.79874213836478,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point r: training %",
+  "printed": "4.7809",
+  "value": 4.78085537833348,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point r: error %",
+  "printed": "21.6",
+  "value": 21.576486305945224,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point u: training %",
+  "printed": "5.2756",
+  "value": 5.2755808280684136,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point u: error %",
+  "printed": "20.6",
+  "value": 20.586025544703233,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point m: training %",
+  "printed": "2.3705",
+  "value": 2.3704605310012674,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point m: error %",
+  "printed": "23.9",
+  "value": 23.90282131661442,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point c: training %",
+  "printed": "3.0028",
+  "value": 3.0028397531580775,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point c: error %",
+  "printed": "36.3",
+  "value": 36.334144363341444,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point d: training %",
+  "printed": "3.0172",
+  "value": 3.0171940235443158,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point d: error %",
+  "printed": "3.1",
+  "value": 3.0901287553648067,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point p: training %",
+  "printed": "1.9278",
+  "value": 1.9277969157825754,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point p: error %",
+  "printed": "4.9",
+  "value": 4.916420845624385,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point h: training %",
+  "printed": "0.6727",
+  "value": 0.6726631937920358,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point h: error %",
+  "printed": "14.2",
+  "value": 14.16579223504722,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point b: training %",
+  "printed": "0.9552",
+  "value": 0.9552214854719141,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point b: error %",
+  "printed": "8.8",
+  "value": 8.754208754208754,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point g: training %",
+  "printed": "0.9674",
+  "value": 0.9673858094787137,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point g: error %",
+  "printed": "4.0",
+  "value": 3.9727582292849033,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point w: training %",
+  "printed": "0.0117",
+  "value": 0.011685848327258226,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point w: error %",
+  "printed": "91.8",
+  "value": 91.75582127123977,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point k: training %",
+  "printed": "0.0227",
+  "value": 0.02272759477821088,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point k: error %",
+  "printed": "87.8",
+  "value": 87.81942078364565,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point z: training %",
+  "printed": "0.3576",
+  "value": 0.3576237646356049,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point z: error %",
+  "printed": "46.0",
+  "value": 45.99906410856341,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point y: training %",
+  "printed": "0.4001",
+  "value": 0.4000792797395178,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:157-164",
+  "what": "figure point y: error %",
+  "printed": "7.9",
+  "value": 7.933081489476525,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:83",
+  "what": "w+k+z errors, CER points",
+  "printed": "7.1",
+  "value": 7.128924296244585,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:83",
+  "what": "Czech CER (CTC)",
+  "printed": "27.17",
+  "value": 27.166704309796113,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:84",
+  "what": "share of all character error, 'roughly a quarter' (%)",
+  "printed": "25",
+  "value": 26.24140276623082,
+  "kind": "approx",
+  "note": "verbal approximation; accepted range 22 to 28",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:85",
+  "what": "share of substitutions and deletions, 'just under a third' (%)",
+  "printed": "33.3",
+  "value": 30.67679802085174,
+  "kind": "lt",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:94",
+  "what": "k emitted, lowest system (%)",
+  "printed": "0.24",
+  "value": 0.24000333917689293,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:94",
+  "what": "k emitted, highest system (%)",
+  "printed": "0.32",
+  "value": 0.3155246663539846,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:95",
+  "what": "w emitted, lowest system (%)",
+  "printed": "0.30",
+  "value": 0.304865049247431,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex:95",
+  "what": "w emitted, highest system (%)",
+  "printed": "0.72",
+  "value": 0.7156449077521304,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_1 sub CER",
+  "printed": "9.09",
+  "value": 9.093194706517632,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_2 sub CER",
+  "printed": "9.56",
+  "value": 9.557483185618205,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_3 sub CER",
+  "printed": "28.11",
+  "value": 28.113257910190338,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_1 norules CER",
+  "printed": "8.90",
+  "value": 8.896811496355516,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_2 norules CER",
+  "printed": "9.43",
+  "value": 9.431768181532465,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_3 norules CER",
+  "printed": "29.39",
+  "value": 29.39449315237254,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_1 column CER",
+  "printed": "8.49",
+  "value": 8.490046067090768,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_2 column CER",
+  "printed": "9.06",
+  "value": 9.06090891947954,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_3 column CER",
+  "printed": "25.48",
+  "value": 25.483029792825906,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_1 medoid CER",
+  "printed": "8.09",
+  "value": 8.091677041276222,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_2 medoid CER",
+  "printed": "8.71",
+  "value": 8.708906908039475,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:122-125 / section7.tex",
+  "what": "task_3 medoid CER",
+  "printed": "26.23",
+  "value": 26.23452354064431,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex:30",
+  "what": "column ROVER gain over best single, cross-family (pts)",
+  "printed": "1.7",
+  "value": 1.6836745169702072,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex:35",
+  "what": "lines changed by the combiner",
+  "printed": "1,583",
+  "value": 1583.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex:35",
+  "what": "share of lines changed (%)",
+  "printed": "33",
+  "value": 32.5586178527355,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex:36",
+  "what": "characters altered (%)",
+  "printed": "2.0",
+  "value": 2.014874084338629,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.00-0.05 lines",
+  "printed": "566",
+  "value": 566.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.00-0.05 helped",
+  "printed": "318",
+  "value": 318.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.00-0.05 hurt",
+  "printed": "188",
+  "value": 188.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.00-0.05 net",
+  "printed": "-269",
+  "value": -269.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.05-0.10 lines",
+  "printed": "497",
+  "value": 497.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.05-0.10 helped",
+  "printed": "220",
+  "value": 220.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.05-0.10 hurt",
+  "printed": "200",
+  "value": 200.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.05-0.10 net",
+  "printed": "-180",
+  "value": -180.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.10-0.15 lines",
+  "printed": "301",
+  "value": 301.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.10-0.15 helped",
+  "printed": "139",
+  "value": 139.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.10-0.15 hurt",
+  "printed": "112",
+  "value": 112.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.10-0.15 net",
+  "printed": "-110",
+  "value": -110.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.15-0.25 lines",
+  "printed": "215",
+  "value": 215.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.15-0.25 helped",
+  "printed": "65",
+  "value": 65.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.15-0.25 hurt",
+  "printed": "108",
+  "value": 108.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:57-60 / section7.tex:38-40",
+  "what": "disagreement 0.15-0.25 net",
+  "printed": "+3",
+  "value": 3.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 1-20 lines",
+  "printed": "81",
+  "value": 81.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 1-20 helped",
+  "printed": "45",
+  "value": 45.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 1-20 hurt",
+  "printed": "27",
+  "value": 27.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 1-20 net",
+  "printed": "-35",
+  "value": -35.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 21-40 lines",
+  "printed": "836",
+  "value": 836.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 21-40 helped",
+  "printed": "408",
+  "value": 408.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 21-40 hurt",
+  "printed": "315",
+  "value": 315.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 21-40 net",
+  "printed": "-363",
+  "value": -363.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 41-60 lines",
+  "printed": "448",
+  "value": 448.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 41-60 helped",
+  "printed": "200",
+  "value": 200.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 41-60 hurt",
+  "printed": "174",
+  "value": 174.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 41-60 net",
+  "printed": "-109",
+  "value": -109.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 61-80 lines",
+  "printed": "146",
+  "value": 146.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 61-80 helped",
+  "printed": "67",
+  "value": 67.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 61-80 hurt",
+  "printed": "53",
+  "value": 53.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 61-80 net",
+  "printed": "-67",
+  "value": -67.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 81-999 lines",
+  "printed": "48",
+  "value": 48.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 81-999 helped",
+  "printed": "21",
+  "value": 21.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 81-999 hurt",
+  "printed": "21",
+  "value": 21.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:62-66",
+  "what": "length 81-999 net",
+  "printed": "-16",
+  "value": -16.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex:54",
+  "what": "language-weighted voting byte-identical to uniform",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex:59",
+  "what": "Spanish share of the rules' cost (%)",
+  "printed": "66",
+  "value": 65.65701220779702,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex:60",
+  "what": "Spanish share of in-family lines (%)",
+  "printed": "20",
+  "value": 19.683257918552037,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex:61",
+  "what": "rules' cost CI excludes zero in-family",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex:62",
+  "what": "rules' cost CI spans zero zero-shot",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap best single vs submitted, delta",
+  "printed": "+0.0034",
+  "value": 0.003414235367117338,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap best single vs submitted, CI low",
+  "printed": "+.0024",
+  "value": 0.0023742179196253738,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap best single vs submitted, CI high",
+  "printed": "+.0045",
+  "value": 0.004477556370141814,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap no rules vs submitted, delta",
+  "printed": "-0.0020",
+  "value": -0.0019638321016211407,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap no rules vs submitted, CI low",
+  "printed": "-.0030",
+  "value": -0.0030232103967933743,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap no rules vs submitted, CI high",
+  "printed": "-.0011",
+  "value": -0.0010520413323561462,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap column vs submitted, delta",
+  "printed": "-0.0060",
+  "value": -0.00603148639426862,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap column vs submitted, CI low",
+  "printed": "-.0070",
+  "value": -0.007046762223617942,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap column vs submitted, CI high",
+  "printed": "-.0050",
+  "value": -0.004984241802096903,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap medoid vs submitted, delta",
+  "printed": "-0.0100",
+  "value": -0.010015176652414082,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap medoid vs submitted, CI low",
+  "printed": "-.0115",
+  "value": -0.011452837813556216,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap medoid vs submitted, CI high",
+  "printed": "-.0087",
+  "value": -0.008692375070831204,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap oracle vs submitted, delta",
+  "printed": "-0.0229",
+  "value": -0.022921933391289104,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap oracle vs submitted, CI low",
+  "printed": "-.0246",
+  "value": -0.02458758183691699,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:101-105",
+  "what": "bootstrap oracle vs submitted, CI high",
+  "printed": "-.0215",
+  "value": -0.02145075818674229,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix.tex:109",
+  "what": "all five bootstrap intervals exclude zero",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex co-error",
+  "what": "Czech: all three misread the same character (%)",
+  "printed": "15.2",
+  "value": 15.22222487866689,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex co-error",
+  "what": "Czech: independence baseline (%)",
+  "printed": "1.6",
+  "value": 1.5689830448719344,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex co-error",
+  "what": "Czech: character-conditioned baseline (%)",
+  "printed": "10.4",
+  "value": 10.441592467730281,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex co-error",
+  "what": "share of excess explained by character identity, Czech ('about two-thirds')",
+  "printed": "0.67",
+  "value": 0.6498536780397878,
+  "kind": "approx",
+  "note": "verbal approximation; accepted range 0.60 to 0.72",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex co-error",
+  "what": "in-family: all three misread the same character (%)",
+  "printed": "2.7",
+  "value": 2.666471418301872,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex co-error",
+  "what": "in-family: independence baseline (%)",
+  "printed": "0.04",
+  "value": 0.04335045680433436,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex co-error",
+  "what": "in-family: character-conditioned baseline (%)",
+  "printed": "0.70",
+  "value": 0.6979097553788177,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex co-error",
+  "what": "share of excess explained by character identity, in-family ('a quarter')",
+  "printed": "0.25",
+  "value": 0.24953454613118417,
+  "kind": "approx",
+  "note": "verbal approximation; accepted range 0.22 to 0.28",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex co-error",
+  "what": "each system exactly right on under 0.4% of Czech lines",
+  "printed": "0.4",
+  "value": 0.30935808197989173,
+  "kind": "lt",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix Table 5",
+  "what": "disagreement 0.25-0.50 lines",
+  "printed": "4",
+  "value": 4.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix Table 5",
+  "what": "disagreement 0.25-0.50 helped",
+  "printed": "1",
+  "value": 1.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix Table 5",
+  "what": "disagreement 0.25-0.50 hurt",
+  "printed": "3",
+  "value": 3.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix Table 5",
+  "what": "disagreement 0.25-0.50 net",
+  "printed": "+3",
+  "value": 3.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix Table 5",
+  "what": "empty reference lines",
+  "printed": "24",
+  "value": 24.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix Table 5",
+  "what": "empty reference helped",
+  "printed": "2",
+  "value": 2.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix Table 5",
+  "what": "empty reference hurt",
+  "printed": "21",
+  "value": 21.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix Table 5",
+  "what": "empty reference net",
+  "printed": "+37",
+  "value": 37.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix Table 5 caption",
+  "what": "total net over all changed lines",
+  "printed": "-553",
+  "value": -553.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex / appendix oracle table",
+  "what": "in-family headroom CI low",
+  "printed": "22.4",
+  "value": 22.42336330272393,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex / appendix oracle table",
+  "what": "in-family headroom CI high",
+  "printed": "33.9",
+  "value": 33.85409867703787,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex / appendix oracle table",
+  "what": "zero-shot headroom CI low",
+  "printed": "24.6",
+  "value": 24.565072645691398,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex / appendix oracle table",
+  "what": "zero-shot headroom CI high",
+  "printed": "33.0",
+  "value": 33.03264964936136,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex / appendix oracle table",
+  "what": "cross-family headroom CI low",
+  "printed": "7.3",
+  "value": 7.339600432580849,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex / appendix oracle table",
+  "what": "cross-family headroom CI high",
+  "printed": "11.7",
+  "value": 11.749491762423023,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex",
+  "what": "in-family vs zero-shot headroom indistinguishable",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex",
+  "what": "regime gap to cross-family, low end ('12')",
+  "printed": "12",
+  "value": 12.411457561757217,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex",
+  "what": "regime gap to cross-family, high end ('25')",
+  "printed": "25",
+  "value": 24.789976431499255,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex / intro",
+  "what": "CTC only exactly correct system (%)",
+  "printed": "4.3",
+  "value": 4.27807486631016,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section4.tex",
+  "what": "CTC least wrong of three (%)",
+  "printed": "11.9",
+  "value": 11.888111888111888,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex partition",
+  "what": "french AR-CORPUS picked, corpus-only lines",
+  "printed": "22.4",
+  "value": 22.401847575057737,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex partition",
+  "what": "french AR-CORPUS picked, other lines",
+  "printed": "15.3",
+  "value": 15.311355311355312,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex partition",
+  "what": "latin AR-CORPUS picked, corpus-only lines",
+  "printed": "22.9",
+  "value": 22.897196261682243,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex partition",
+  "what": "latin AR-CORPUS picked, other lines",
+  "printed": "17.4",
+  "value": 17.435897435897434,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex partition",
+  "what": "spanish AR-CORPUS picked, corpus-only lines",
+  "printed": "27.4",
+  "value": 27.426810477657938,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex partition",
+  "what": "spanish AR-CORPUS picked, other lines",
+  "printed": "27.6",
+  "value": 27.5974025974026,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex partition",
+  "what": "headroom higher with corpus-only characters in Latin, lower in French and Spanish",
+  "printed": "yes",
+  "value": 1.0,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table / appendix",
+  "what": "ablation in-family character CER",
+  "printed": "41.2",
+  "value": 41.169912102678545,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table / appendix",
+  "what": "ablation zero-shot character CER",
+  "printed": "43.4",
+  "value": 43.387390785090204,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table / appendix",
+  "what": "ablation cross-family character CER",
+  "printed": "59.9",
+  "value": 59.858735601502985,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table / appendix",
+  "what": "ablation in-family corpus_bpe CER",
+  "printed": "46.1",
+  "value": 46.09130962163284,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table / appendix",
+  "what": "ablation zero-shot corpus_bpe CER",
+  "printed": "49.0",
+  "value": 49.02885159343768,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table / appendix",
+  "what": "ablation cross-family corpus_bpe CER",
+  "printed": "65.2",
+  "value": 65.191055992444,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table / appendix",
+  "what": "ablation in-family general CER",
+  "printed": "49.0",
+  "value": 49.04842943431172,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table / appendix",
+  "what": "ablation zero-shot general CER",
+  "printed": "52.0",
+  "value": 51.97686843924822,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table / appendix",
+  "what": "ablation cross-family general CER",
+  "printed": "71.6",
+  "value": 71.55616697123381,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table",
+  "what": "ablation in-family three-way headroom",
+  "printed": "7.7",
+  "value": 7.728170352309284,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table",
+  "what": "ablation in-family three-way CI low",
+  "printed": "6.7",
+  "value": 6.717772948195555,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table",
+  "what": "ablation in-family three-way CI high",
+  "printed": "8.7",
+  "value": 8.717985847265233,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table",
+  "what": "ablation zero-shot three-way headroom",
+  "printed": "7.2",
+  "value": 7.2147772546178945,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table",
+  "what": "ablation zero-shot three-way CI low",
+  "printed": "4.8",
+  "value": 4.807247677879536,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table",
+  "what": "ablation zero-shot three-way CI high",
+  "printed": "11.0",
+  "value": 10.977222422396233,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table",
+  "what": "ablation cross-family three-way headroom",
+  "printed": "3.8",
+  "value": 3.769766404829695,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table",
+  "what": "ablation cross-family three-way CI low",
+  "printed": "3.2",
+  "value": 3.219297413610516,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation table",
+  "what": "ablation cross-family three-way CI high",
+  "printed": "4.3",
+  "value": 4.296977424919195,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation",
+  "what": "general minus character, in-family (pts)",
+  "printed": "7.9",
+  "value": 7.878517331633173,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation",
+  "what": "general minus character, cross-family (pts)",
+  "printed": "11.7",
+  "value": 11.697431369730815,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation",
+  "what": "every pairwise CER difference excludes zero",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation",
+  "what": "cross-family interval entirely below both others",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation",
+  "what": "within-family headroom from vocabulary, low ('4')",
+  "printed": "4",
+  "value": 4.267114939692497,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation",
+  "what": "within-family headroom from vocabulary, high ('8')",
+  "printed": "8",
+  "value": 7.728170352309284,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation",
+  "what": "character+general is the least complementary pair in every regime",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section5.tex ablation",
+  "what": "smaller decoder keeps the ordering in every regime",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family character",
+  "printed": "41.2",
+  "value": 41.169912102678545,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family character CI low",
+  "printed": "37.4",
+  "value": 37.44022111997784,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family character CI high",
+  "printed": "44.8",
+  "value": 44.84719388468775,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot character",
+  "printed": "43.4",
+  "value": 43.387390785090204,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot character CI low",
+  "printed": "36.8",
+  "value": 36.82745820462407,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot character CI high",
+  "printed": "50.0",
+  "value": 49.99108511982812,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family character",
+  "printed": "59.9",
+  "value": 59.858735601502985,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family character CI low",
+  "printed": "55.8",
+  "value": 55.833931957620145,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family character CI high",
+  "printed": "64.0",
+  "value": 64.00547917165468,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family corpus_bpe",
+  "printed": "46.1",
+  "value": 46.09130962163284,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family corpus_bpe CI low",
+  "printed": "42.4",
+  "value": 42.37350218393003,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family corpus_bpe CI high",
+  "printed": "49.9",
+  "value": 49.88250066173711,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot corpus_bpe",
+  "printed": "49.0",
+  "value": 49.02885159343768,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot corpus_bpe CI low",
+  "printed": "42.1",
+  "value": 42.131944268751006,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot corpus_bpe CI high",
+  "printed": "55.6",
+  "value": 55.60477114035835,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family corpus_bpe",
+  "printed": "65.2",
+  "value": 65.191055992444,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family corpus_bpe CI low",
+  "printed": "61.6",
+  "value": 61.610554082217206,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family corpus_bpe CI high",
+  "printed": "69.0",
+  "value": 68.96087723069446,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family general",
+  "printed": "49.0",
+  "value": 49.04842943431172,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family general CI low",
+  "printed": "45.3",
+  "value": 45.255586359646216,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family general CI high",
+  "printed": "52.8",
+  "value": 52.797413381513635,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot general",
+  "printed": "52.0",
+  "value": 51.97686843924822,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot general CI low",
+  "printed": "46.0",
+  "value": 45.969215673003546,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot general CI high",
+  "printed": "58.0",
+  "value": 57.98553248832494,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family general",
+  "printed": "71.6",
+  "value": 71.55616697123381,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family general CI low",
+  "printed": "67.9",
+  "value": 67.89876312119536,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family general CI high",
+  "printed": "75.3",
+  "value": 75.32350752143408,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family all three",
+  "printed": "7.7",
+  "value": 7.728170352309284,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family all three CI low",
+  "printed": "6.7",
+  "value": 6.717772948195555,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family all three CI high",
+  "printed": "8.7",
+  "value": 8.717985847265233,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot all three",
+  "printed": "7.2",
+  "value": 7.2147772546178945,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot all three CI low",
+  "printed": "4.8",
+  "value": 4.807247677879536,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot all three CI high",
+  "printed": "11.0",
+  "value": 10.977222422396233,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family all three",
+  "printed": "3.8",
+  "value": 3.769766404829695,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family all three CI low",
+  "printed": "3.2",
+  "value": 3.219297413610516,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family all three CI high",
+  "printed": "4.3",
+  "value": 4.296977424919195,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family corpus_bpe+general",
+  "printed": "7.0",
+  "value": 7.031445956418741,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family corpus_bpe+general CI low",
+  "printed": "6.3",
+  "value": 6.269745335093452,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family corpus_bpe+general CI high",
+  "printed": "7.8",
+  "value": 7.827155192305299,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot corpus_bpe+general",
+  "printed": "6.7",
+  "value": 6.724358974358981,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot corpus_bpe+general CI low",
+  "printed": "5.3",
+  "value": 5.316286900049075,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot corpus_bpe+general CI high",
+  "printed": "8.3",
+  "value": 8.277731781730369,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family corpus_bpe+general",
+  "printed": "2.9",
+  "value": 2.900787401574811,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family corpus_bpe+general CI low",
+  "printed": "2.5",
+  "value": 2.4586591656858126,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family corpus_bpe+general CI high",
+  "printed": "3.3",
+  "value": 3.333357204410625,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family character+corpus_bpe",
+  "printed": "5.7",
+  "value": 5.709275742183764,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family character+corpus_bpe CI low",
+  "printed": "4.9",
+  "value": 4.926071059496817,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family character+corpus_bpe CI high",
+  "printed": "6.5",
+  "value": 6.470500129268728,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot character+corpus_bpe",
+  "printed": "5.5",
+  "value": 5.541470481709533,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot character+corpus_bpe CI low",
+  "printed": "3.4",
+  "value": 3.4081731644920827,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot character+corpus_bpe CI high",
+  "printed": "9.0",
+  "value": 9.031570493796856,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family character+corpus_bpe",
+  "printed": "3.2",
+  "value": 3.2106472747230135,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family character+corpus_bpe CI low",
+  "printed": "2.7",
+  "value": 2.714763596836912,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family character+corpus_bpe CI high",
+  "printed": "3.7",
+  "value": 3.700429991631228,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family character+general",
+  "printed": "4.3",
+  "value": 4.267114939692497,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family character+general CI low",
+  "printed": "3.6",
+  "value": 3.591906841391427,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main in-family character+general CI high",
+  "printed": "5.0",
+  "value": 4.971717145098859,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot character+general",
+  "printed": "4.6",
+  "value": 4.607026439695765,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot character+general CI low",
+  "printed": "2.5",
+  "value": 2.4515389075189744,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main zero-shot character+general CI high",
+  "printed": "8.3",
+  "value": 8.335987244401968,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family character+general",
+  "printed": "1.4",
+  "value": 1.4338147017459704,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family character+general CI low",
+  "printed": "1.1",
+  "value": 1.1240356469331039,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (main)",
+  "what": "main cross-family character+general CI high",
+  "printed": "1.7",
+  "value": 1.7164794445209186,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family character",
+  "printed": "39.1",
+  "value": 39.09147495249918,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family character CI low",
+  "printed": "35.4",
+  "value": 35.38316095118933,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family character CI high",
+  "printed": "42.9",
+  "value": 42.92516903745627,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot character",
+  "printed": "41.1",
+  "value": 41.12452071154692,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot character CI low",
+  "printed": "34.8",
+  "value": 34.81711489167886,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot character CI high",
+  "printed": "47.4",
+  "value": 47.42659606041398,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family character",
+  "printed": "58.8",
+  "value": 58.83210479847237,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family character CI low",
+  "printed": "54.6",
+  "value": 54.58153665999432,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family character CI high",
+  "printed": "63.2",
+  "value": 63.185113249373195,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family corpus_bpe",
+  "printed": "44.2",
+  "value": 44.18824804250878,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family corpus_bpe CI low",
+  "printed": "40.2",
+  "value": 40.199353638486905,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family corpus_bpe CI high",
+  "printed": "48.2",
+  "value": 48.18404428363748,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot corpus_bpe",
+  "printed": "47.5",
+  "value": 47.52027154440883,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot corpus_bpe CI low",
+  "printed": "40.6",
+  "value": 40.568989468229354,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot corpus_bpe CI high",
+  "printed": "54.3",
+  "value": 54.313938750009406,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family corpus_bpe",
+  "printed": "65.1",
+  "value": 65.10481900498942,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family corpus_bpe CI low",
+  "printed": "61.3",
+  "value": 61.34155848792076,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family corpus_bpe CI high",
+  "printed": "69.0",
+  "value": 68.98684232968571,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family general",
+  "printed": "46.6",
+  "value": 46.60229433969789,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family general CI low",
+  "printed": "42.5",
+  "value": 42.498341907729206,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family general CI high",
+  "printed": "50.7",
+  "value": 50.70908754374969,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot general",
+  "printed": "49.3",
+  "value": 49.264567226098436,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot general CI low",
+  "printed": "43.0",
+  "value": 42.9972810569045,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot general CI high",
+  "printed": "55.7",
+  "value": 55.66674309414562,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family general",
+  "printed": "70.3",
+  "value": 70.25234585138492,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family general CI low",
+  "printed": "66.5",
+  "value": 66.49086142476794,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family general CI high",
+  "printed": "74.3",
+  "value": 74.33037204655452,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family all three",
+  "printed": "8.6",
+  "value": 8.639410685601758,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family all three CI low",
+  "printed": "7.4",
+  "value": 7.445392244940844,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family all three CI high",
+  "printed": "9.9",
+  "value": 9.900169854353981,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot all three",
+  "printed": "7.3",
+  "value": 7.283148643484903,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot all three CI low",
+  "printed": "4.6",
+  "value": 4.584413045813792,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot all three CI high",
+  "printed": "11.5",
+  "value": 11.496623849685628,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family all three",
+  "printed": "3.6",
+  "value": 3.5528565944229142,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family all three CI low",
+  "printed": "2.9",
+  "value": 2.9191312015357984,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family all three CI high",
+  "printed": "4.1",
+  "value": 4.1141955788279025,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family corpus_bpe+general",
+  "printed": "8.3",
+  "value": 8.306550382188572,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family corpus_bpe+general CI low",
+  "printed": "7.6",
+  "value": 7.581904873214475,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family corpus_bpe+general CI high",
+  "printed": "9.1",
+  "value": 9.077900769170158,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot corpus_bpe+general",
+  "printed": "8.4",
+  "value": 8.386243386243388,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot corpus_bpe+general CI low",
+  "printed": "6.3",
+  "value": 6.300630321746316,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot corpus_bpe+general CI high",
+  "printed": "11.3",
+  "value": 11.293599083188141,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family corpus_bpe+general",
+  "printed": "3.8",
+  "value": 3.812917875614985,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family corpus_bpe+general CI low",
+  "printed": "3.4",
+  "value": 3.354801934465711,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family corpus_bpe+general CI high",
+  "printed": "4.3",
+  "value": 4.278104411026089,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family character+corpus_bpe",
+  "printed": "6.0",
+  "value": 6.032286525681699,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family character+corpus_bpe CI low",
+  "printed": "5.1",
+  "value": 5.117863945949048,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family character+corpus_bpe CI high",
+  "printed": "7.0",
+  "value": 6.978059133970789,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot character+corpus_bpe",
+  "printed": "5.3",
+  "value": 5.311425296140621,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot character+corpus_bpe CI low",
+  "printed": "2.9",
+  "value": 2.9144193808628263,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot character+corpus_bpe CI high",
+  "printed": "9.1",
+  "value": 9.121694097946556,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family character+corpus_bpe",
+  "printed": "2.8",
+  "value": 2.788538721948839,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family character+corpus_bpe CI low",
+  "printed": "2.2",
+  "value": 2.216018290033308,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family character+corpus_bpe CI high",
+  "printed": "3.3",
+  "value": 3.30432774218319,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family character+general",
+  "printed": "5.0",
+  "value": 5.017509541658566,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family character+general CI low",
+  "printed": "4.2",
+  "value": 4.188273683315381,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small in-family character+general CI high",
+  "printed": "5.9",
+  "value": 5.928644236058485,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot character+general",
+  "printed": "4.8",
+  "value": 4.799388612915559,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot character+general CI low",
+  "printed": "2.6",
+  "value": 2.5748565023691468,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small zero-shot character+general CI high",
+  "printed": "9.0",
+  "value": 8.963490676268794,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family character+general",
+  "printed": "1.8",
+  "value": 1.7834083691061968,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family character+general CI low",
+  "printed": "1.3",
+  "value": 1.3104500928855103,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix ablation table (small)",
+  "what": "small cross-family character+general CI high",
+  "printed": "2.3",
+  "value": 2.2535970136881214,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex absence",
+  "what": "absent occurrences",
+  "printed": "769",
+  "value": 769.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex absence",
+  "what": "unseen combinations",
+  "printed": "619",
+  "value": 619.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex absence",
+  "what": "unseen components",
+  "printed": "150",
+  "value": 150.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex absence",
+  "what": "dot above in training",
+  "printed": "2,091",
+  "value": 2091.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex absence",
+  "what": "acute in training",
+  "printed": "1,616",
+  "value": 1616.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex absence",
+  "what": "all three systems emit the dot above and the acute; none emits the macron",
+  "printed": "yes",
+  "value": true,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex contrast",
+  "what": "adequately supported letters",
+  "printed": "19",
+  "value": 19.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex contrast",
+  "what": "low-support gap (pts)",
+  "printed": "41.8",
+  "value": 41.820356675082245,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex contrast",
+  "what": "gap CI low",
+  "printed": "32.8",
+  "value": 32.752094258461916,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex contrast",
+  "what": "gap CI high",
+  "printed": "48.5",
+  "value": 48.53017882932999,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex lines",
+  "what": "Czech lines with a low-support character (%)",
+  "printed": "91.3",
+  "value": 91.26063418406805,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex lines",
+  "what": "best CER, low-support lines",
+  "printed": "27.8",
+  "value": 27.817651061214637,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex lines",
+  "what": "best CER, other lines",
+  "printed": "17.7",
+  "value": 17.72756206238065,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex lines",
+  "what": "headroom, low-support lines",
+  "printed": "8.8",
+  "value": 8.844879280416613,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex lines",
+  "what": "headroom, other lines",
+  "printed": "16.2",
+  "value": 16.15798922800719,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex control",
+  "what": "Czech headroom without diacritics",
+  "printed": "12.1",
+  "value": 12.05002233139795,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex control",
+  "what": "Czech joint failure without diacritics",
+  "printed": "99.3",
+  "value": 99.30394431554525,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex control",
+  "what": "other regimes' headroom without diacritics, low ('29')",
+  "printed": "29",
+  "value": 29.253112033195023,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section6.tex control",
+  "what": "other regimes' headroom without diacritics, high ('30')",
+  "printed": "30",
+  "value": 29.77656816302787,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.2",
+  "what": "minority-correct lines",
+  "printed": "764",
+  "value": 764.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.2",
+  "what": "minority-correct share (%)",
+  "printed": "15.7",
+  "value": 15.713698066639243,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.2",
+  "what": "submitted keeps right answer (%)",
+  "printed": "36.9",
+  "value": 36.910994764397905,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.2",
+  "what": "column voting keeps right answer (%)",
+  "printed": "41.1",
+  "value": 41.09947643979058,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.2",
+  "what": "submitted keeps it when AR-ADAPT is right (%)",
+  "printed": "65.4",
+  "value": 65.39589442815249,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.2",
+  "what": "submitted keeps it when AR-CORPUS is right (%)",
+  "printed": "19.1",
+  "value": 19.069767441860467,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.2",
+  "what": "submitted keeps it when CTC is right (%)",
+  "printed": "8.7",
+  "value": 8.653846153846153,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.2",
+  "what": "lines where the wrong pair agrees",
+  "printed": "131",
+  "value": 131.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.2",
+  "what": "combiner never keeps the right answer there",
+  "printed": "yes",
+  "value": 1.0,
+  "kind": "claim",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "minimum band 1 net",
+  "printed": "-269",
+  "value": -269.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "minimum band 2 net",
+  "printed": "-180",
+  "value": -180.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "minimum band 3 net",
+  "printed": "-110",
+  "value": -110.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "minimum band 4 net",
+  "printed": "+3",
+  "value": 3.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "minimum band 5 net",
+  "printed": "+3",
+  "value": 3.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "mean band 1 net",
+  "printed": "-122",
+  "value": -122.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "mean band 2 net",
+  "printed": "-136",
+  "value": -136.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "mean band 3 net",
+  "printed": "-74",
+  "value": -74.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "mean band 4 net",
+  "printed": "-91",
+  "value": -91.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "mean band 5 net",
+  "printed": "-92",
+  "value": -92.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "mean band 6 net",
+  "printed": "-38",
+  "value": -38.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "maximum band 1 net",
+  "printed": "-54",
+  "value": -54.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "maximum band 2 net",
+  "printed": "-134",
+  "value": -134.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "maximum band 3 net",
+  "printed": "-78",
+  "value": -78.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "maximum band 4 net",
+  "printed": "-115",
+  "value": -115.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "maximum band 5 net",
+  "printed": "-137",
+  "value": -137.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix measures table",
+  "what": "maximum band 6 net",
+  "printed": "-35",
+  "value": -35.0,
+  "kind": "int",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3 / appendix selector table",
+  "what": "in-family medoid CER",
+  "printed": "8.42",
+  "value": 8.424914814753038,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3 / appendix selector table",
+  "what": "zero-shot medoid CER",
+  "printed": "8.98",
+  "value": 8.982337041925954,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3 / appendix selector table",
+  "what": "cross-family medoid CER",
+  "printed": "27.77",
+  "value": 27.772416483584173,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3 / appendix selector table",
+  "what": "in-family selector_cv CER",
+  "printed": "8.73",
+  "value": 8.725940281681904,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3 / appendix selector table",
+  "what": "zero-shot selector_cv CER",
+  "printed": "9.54",
+  "value": 9.54491168520963,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3 / appendix selector table",
+  "what": "cross-family selector_cv CER",
+  "printed": "27.12",
+  "value": 27.123585816068825,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3 / appendix selector table",
+  "what": "in-family selector_transfer CER",
+  "printed": "8.73",
+  "value": 8.725940281681904,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3 / appendix selector table",
+  "what": "zero-shot selector_transfer CER",
+  "printed": "9.16",
+  "value": 9.16148092274813,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3 / appendix selector table",
+  "what": "cross-family selector_transfer CER",
+  "printed": "29.86",
+  "value": 29.860583536948443,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3",
+  "what": "medoid recovers in-family (%)",
+  "printed": "38",
+  "value": 38.33904003800983,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3",
+  "what": "medoid recovers zero-shot (%)",
+  "printed": "31",
+  "value": 30.973451327433605,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3",
+  "what": "learned selector recovers in-family (%)",
+  "printed": "27",
+  "value": 26.90892392315997,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3",
+  "what": "learned selector zero-shot, low ('11')",
+  "printed": "11",
+  "value": 11.172566371681416,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "section7.tex 7.3",
+  "what": "learned selector zero-shot, high ('25')",
+  "printed": "25",
+  "value": 24.668141592920335,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix selector table",
+  "what": "in-family medoid gain",
+  "printed": "+1.01",
+  "value": 1.0097034284763287,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix selector table",
+  "what": "in-family medoid gain CI low",
+  "printed": "0.73",
+  "value": 0.7278000750355732,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix selector table",
+  "what": "in-family medoid gain CI high",
+  "printed": "1.31",
+  "value": 1.3114136497490037,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix selector table",
+  "what": "zero-shot medoid gain",
+  "printed": "+0.88",
+  "value": 0.8800050286001628,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix selector table",
+  "what": "zero-shot medoid gain CI low",
+  "printed": "0.38",
+  "value": 0.3762094614398423,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix selector table",
+  "what": "zero-shot medoid gain CI high",
+  "printed": "1.47",
+  "value": 1.4653201043899782,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix selector table",
+  "what": "cross-family medoid gain",
+  "printed": "-0.61",
+  "value": -0.6057121737880589,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix selector table",
+  "what": "cross-family medoid gain CI low",
+  "printed": "-1.21",
+  "value": -1.2078081207839657,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ },
+ {
+  "loc": "appendix selector table",
+  "what": "cross-family medoid gain CI high",
+  "printed": "0.06",
+  "value": 0.05603838887437242,
+  "kind": "num",
+  "note": "",
+  "status": "PASS"
+ }
+]

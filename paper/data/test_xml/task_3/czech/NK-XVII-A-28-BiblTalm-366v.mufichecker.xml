@@ -1,0 +1,517 @@
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>NK-XVII-A-28-BiblTalm-366v.jpg</fileName>
+    </sourceImageInformation>
+  </Description>
+  <Tags>
+    <OtherTag ID="BT16575" LABEL="MarginTextZone" DESCRIPTION="block type MarginTextZone"/><OtherTag ID="BT16576" LABEL="DamageZone" DESCRIPTION="block type DamageZone"/><OtherTag ID="BT16577" LABEL="DigitizationArtefactZone" DESCRIPTION="block type DigitizationArtefactZone"/><OtherTag ID="BT16578" LABEL="DropCapitalZone" DESCRIPTION="block type DropCapitalZone"/><OtherTag ID="BT16579" LABEL="GraphicZone" DESCRIPTION="block type GraphicZone"/><OtherTag ID="BT16581" LABEL="NumberingZone" DESCRIPTION="block type NumberingZone"/><OtherTag ID="BT16582" LABEL="QuireMarksZone" DESCRIPTION="block type QuireMarksZone"/><OtherTag ID="BT16583" LABEL="RunningTitleZone" DESCRIPTION="block type RunningTitleZone"/><OtherTag ID="BT16584" LABEL="SealZone" DESCRIPTION="block type SealZone"/><OtherTag ID="BT16585" LABEL="StampZone" DESCRIPTION="block type StampZone"/><OtherTag ID="BT27696" LABEL="text" DESCRIPTION="block type text"/>
+    <OtherTag ID="LT6926" LABEL="DefaultLine" DESCRIPTION="line type DefaultLine"/><OtherTag ID="LT6927" LABEL="HeadingLine" DESCRIPTION="line type HeadingLine"/><OtherTag ID="LT6928" LABEL="InterlinearLine" DESCRIPTION="line type InterlinearLine"/><OtherTag ID="LT11538" LABEL="default;} language {type: und" DESCRIPTION="line type default;} language {type: und"/>
+  </Tags>
+  <Layout>
+    <Page WIDTH="2133" HEIGHT="3123" PHYSICAL_IMG_NR="11" ID="eSc_dummypage_">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="2133" HEIGHT="3123">
+        <TextBlock HPOS="458" VPOS="347" WIDTH="642" HEIGHT="2316" ID="eSc_textblock_5686ac5d" TAGREFS="BT27696">
+          <Shape><Polygon POINTS="489 347 1058 347 1072 367 1065 969 1086 1060 1065 1082 1065 1511 1100 1677 1065 1846 1065 2663 479 2663 458 2621 479 2047 815 2047 845 2038 859 1976 836 1677 479 1663 485 1547 746 1533 775 1511 782 1407 768 1290 718 1247 472 1233 489 347"/></Shape>
+          <TextLine ID="eSc_line_43bd0100" TAGREFS="LT11538" BASELINE="484 376 1056 381" HPOS="482" VPOS="340" WIDTH="574" HEIGHT="59">
+            <Shape><Polygon POINTS="1039 348 1022 348 1004 348 987 348 970 348 952 348 935 348 918 348 900 348 883 348 866 348 848 348 831 348 813 348 796 348 779 348 761 348 744 348 727 348 709 348 692 348 675 348 657 348 640 348 623 348 605 348 588 348 570 348 553 348 536 348 518 348 501 348 499 340 484 340 484 376 482 399 1055 399 1056 381 1056 348 1039 348"/></Shape>
+            <String CONTENT="dáni buḋte gím.nebom bdie iakoz̃to poc̃et" HPOS="482" VPOS="340" WIDTH="574" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_8738d9be" TAGREFS="LT11538" BASELINE="480 412 1055 419" HPOS="479" VPOS="390" WIDTH="576" HEIGHT="57">
+            <Shape><Polygon POINTS="480 412 479 432 534 442 536 442 586 435 593 435 597 435 621 444 623 444 624 444 715 438 756 437 760 440 761 444 763 444 763 445 765 445 767 445 768 445 819 442 866 438 1051 447 1055 419 1053 390 480 390 480 412"/></Shape>
+            <String CONTENT="magice wydati za duṡe waṡe aby sradostí" HPOS="479" VPOS="390" WIDTH="576" HEIGHT="57"/>
+          </TextLine>
+          <TextLine ID="eSc_line_8eea01a1" TAGREFS="LT11538" BASELINE="484 458 1062 458" HPOS="484" VPOS="432" WIDTH="578" HEIGHT="48">
+            <Shape><Polygon POINTS="484 433 484 458 484 475 1060 480 1062 458 1062 433 484 432 484 433"/></Shape>
+            <String CONTENT="to c̃inili a netruchlece neb to nepṙislus̃ie" HPOS="484" VPOS="432" WIDTH="578" HEIGHT="48"/>
+          </TextLine>
+          <TextLine ID="eSc_line_80112800" TAGREFS="LT11538" BASELINE="482 492 1050 497" HPOS="480" VPOS="464" WIDTH="570" HEIGHT="58">
+            <Shape><Polygon POINTS="482 492 480 508 1046 522 1050 497 1048 464 482 464 482 492"/></Shape>
+            <String CONTENT="wám.Modlte se za nas.A doufame że do" HPOS="480" VPOS="464" WIDTH="570" HEIGHT="58"/>
+          </TextLine>
+          <TextLine ID="eSc_line_30f7aa64" TAGREFS="LT11538" BASELINE="482 532 1048 537" HPOS="480" VPOS="497" WIDTH="568" HEIGHT="58">
+            <Shape><Polygon POINTS="482 518 482 532 480 549 1044 555 1048 537 1046 511 992 501 878 501 876 501 874 501 872 501 860 510 857 510 574 508 572 506 560 497 558 497 557 497 555 497 491 504 482 518"/></Shape>
+            <String CONTENT="bré swiedomíe mame we wṡiech dobrze" HPOS="480" VPOS="497" WIDTH="568" HEIGHT="58"/>
+          </TextLine>
+          <TextLine ID="eSc_line_9343f717" TAGREFS="LT11538" BASELINE="484 570 1043 574" HPOS="482" VPOS="544" WIDTH="561" HEIGHT="49">
+            <Shape><Polygon POINTS="484 570 482 593 1041 589 1043 574 1043 548 484 544 484 570"/></Shape>
+            <String CONTENT="chtiece obcowati A wiece prosym was." HPOS="482" VPOS="544" WIDTH="561" HEIGHT="49"/>
+          </TextLine>
+          <TextLine ID="eSc_line_449e769f" TAGREFS="LT11538" BASELINE="482 608 1063 614" HPOS="480" VPOS="582" WIDTH="583" HEIGHT="54">
+            <Shape><Polygon POINTS="482 608 480 628 496 636 498 636 499 636 1062 631 1063 614 1060 582 482 582 482 608"/></Shape>
+            <String CONTENT="abyṡte to uc̃inili c̃ím spieṡe nawracen bu" HPOS="480" VPOS="582" WIDTH="583" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_3225c729" TAGREFS="LT11538" BASELINE="482 652 1055 652" HPOS="482" VPOS="619" WIDTH="573" HEIGHT="52">
+            <Shape><Polygon POINTS="482 652 482 671 1055 671 1055 652 1055 619 482 619 482 652"/></Shape>
+            <String CONTENT="du wám.A bóh pokoge genż ḡt wywedl" HPOS="482" VPOS="619" WIDTH="573" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_b4361581" TAGREFS="LT11538" BASELINE="482 685 1058 690" HPOS="480" VPOS="661" WIDTH="578" HEIGHT="50">
+            <Shape><Polygon POINTS="482 685 480 704 485 709 485 711 487 711 489 711 491 711 1056 709 1058 690 1056 662 482 661 482 685"/></Shape>
+            <String CONTENT="z mrtwych pastyṙe welikeo o wec we krwi" HPOS="480" VPOS="661" WIDTH="578" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_a3f100fd" TAGREFS="LT11538" BASELINE="480 723 1053 728" HPOS="479" VPOS="690" WIDTH="574" HEIGHT="59">
+            <Shape><Polygon POINTS="480 723 479 746 1050 749 1053 728 1051 694 919 700 480 690 480 723"/></Shape>
+            <String CONTENT="swiedecte wieċneo pana naṡeo gez̃iṡe kri" HPOS="479" VPOS="690" WIDTH="574" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_4ad37828" TAGREFS="LT11538" BASELINE="480 763 1048 768" HPOS="479" VPOS="737" WIDTH="569" HEIGHT="55">
+            <Shape><Polygon POINTS="480 763 479 779 510 789 511 789 513 789 668 782 859 792 860 792 1046 784 1048 768 1046 737 480 737 480 763"/></Shape>
+            <String CONTENT="sta pr̃ihotow nas we wṡem dobrem aby" HPOS="479" VPOS="737" WIDTH="569" HEIGHT="55"/>
+          </TextLine>
+          <TextLine ID="eSc_line_65dcd50e" TAGREFS="LT11538" BASELINE="479 803 1048 803" HPOS="479" VPOS="779" WIDTH="569" HEIGHT="46">
+            <Shape><Polygon POINTS="479 803 479 822 1046 825 1048 803 1046 779 479 779 479 803"/></Shape>
+            <String CONTENT="ste ċinili woli geo c̃iníe w was coz̃ by se" HPOS="479" VPOS="779" WIDTH="569" HEIGHT="46"/>
+          </TextLine>
+          <TextLine ID="eSc_line_14c3193c" TAGREFS="LT11538" BASELINE="480 838 1062 844" HPOS="479" VPOS="810" WIDTH="583" HEIGHT="55">
+            <Shape><Polygon POINTS="480 838 479 855 494 864 496 864 498 865 1060 865 1062 844 1060 810 480 810 480 838"/></Shape>
+            <String CONTENT="libilo pṙed nim skrze gez̃iṡe krasta.gemuż" HPOS="479" VPOS="810" WIDTH="583" HEIGHT="55"/>
+          </TextLine>
+          <TextLine ID="eSc_line_166fa0cd" TAGREFS="LT11538" BASELINE="479 879 1055 877" HPOS="477" VPOS="853" WIDTH="578" HEIGHT="50">
+            <Shape><Polygon POINTS="477 874 479 879 479 895 879 903 881 903 883 903 919 895 921 895 1008 903 1010 903 1053 893 1055 877 1050 853 485 853 477 874"/></Shape>
+            <String CONTENT="to ḡt chwala na wieki wiekow.amen:" HPOS="477" VPOS="853" WIDTH="578" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_12283268" TAGREFS="LT11538" BASELINE="479 914 1044 921" HPOS="477" VPOS="879" WIDTH="567" HEIGHT="61">
+            <Shape><Polygon POINTS="619 879 617 879 616 879 614 879 603 886 598 890 541 890 539 886 532 881 532 879 531 879 529 879 527 879 479 886 479 914 477 928 517 938 518 940 1043 940 1044 921 1041 884 991 893 938 884 935 884 933 884 925 884 843 891 833 884 831 883 829 883 827 883 826 883 810 884 777 891 768 886 763 881 761 881 760 881 758 881 756 881 739 886 721 891 643 891 635 886 621 879 619 879"/></Shape>
+            <String CONTENT="Ale prosym was bratr̃ie abyṡte snesli" HPOS="477" VPOS="879" WIDTH="567" HEIGHT="61"/>
+          </TextLine>
+          <TextLine ID="eSc_line_43386f3c" TAGREFS="LT11538" BASELINE="479 954 1046 957" HPOS="477" VPOS="928" WIDTH="569" HEIGHT="50">
+            <Shape><Polygon POINTS="479 954 477 968 531 978 532 978 1044 975 1046 957 1044 931 479 928 479 954"/></Shape>
+            <String CONTENT="slowo utieṡenie zagte skrze nemnoha" HPOS="477" VPOS="928" WIDTH="569" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_f0c99238" TAGREFS="LT11538" BASELINE="482 990 1056 995" HPOS="480" VPOS="962" WIDTH="576" HEIGHT="51">
+            <Shape><Polygon POINTS="482 990 480 1011 1053 1013 1056 995 1056 968 482 962 482 990"/></Shape>
+            <String CONTENT="slowa psal sem wam Poznayte bratra" HPOS="480" VPOS="962" WIDTH="576" HEIGHT="51"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5bb51581" TAGREFS="LT11538" BASELINE="479 1030 1084 1039" HPOS="477" VPOS="999" WIDTH="607" HEIGHT="59">
+            <Shape><Polygon POINTS="479 1030 477 1053 1081 1058 1084 1039 1082 1011 909 1001 907 1001 862 1008 857 1008 852 1001 850 1001 850 999 848 999 846 999 845 999 479 1001 479 1030"/></Shape>
+            <String CONTENT="naṡe tymotea poslaneo s nímżto pr̃igde li ti" HPOS="477" VPOS="999" WIDTH="607" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_75356f22" TAGREFS="LT11538" BASELINE="480 1070 1055 1073" HPOS="479" VPOS="1041" WIDTH="576" HEIGHT="50">
+            <Shape><Polygon POINTS="480 1070 479 1091 1053 1089 1055 1073 1053 1044 480 1041 480 1070"/></Shape>
+            <String CONTENT="pospies̃negie uzṙmi was Pozdrawte w" HPOS="479" VPOS="1041" WIDTH="576" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_70d4b46f" TAGREFS="LT11538" BASELINE="482 1108 1055 1113" HPOS="480" VPOS="1079" WIDTH="575" HEIGHT="55">
+            <Shape><Polygon POINTS="482 1108 480 1134 1053 1134 1055 1113 1051 1079 482 1079 482 1108"/></Shape>
+            <String CONTENT="sech wládaṙow waṡich a wṡech swatych" HPOS="480" VPOS="1079" WIDTH="575" HEIGHT="55"/>
+          </TextLine>
+          <TextLine ID="eSc_line_744c83e0" TAGREFS="LT11538" BASELINE="475 1146 1048 1150" HPOS="473" VPOS="1115" WIDTH="575" HEIGHT="56">
+            <Shape><Polygon POINTS="475 1146 473 1171 1046 1167 1048 1150 1046 1122 475 1115 475 1146"/></Shape>
+            <String CONTENT="Pozdrawugi was z wlachow bratr̃íe" HPOS="473" VPOS="1115" WIDTH="575" HEIGHT="56"/>
+          </TextLine>
+          <TextLine ID="eSc_line_cce04b15" TAGREFS="LT11538" BASELINE="482 1186 1069 1191" HPOS="480" VPOS="1152" WIDTH="589" HEIGHT="64">
+            <Shape><Polygon POINTS="482 1186 480 1209 662 1204 673 1212 673 1214 675 1214 676 1214 678 1216 826 1216 826 1214 827 1214 867 1205 883 1216 885 1216 886 1216 888 1216 890 1216 893 1216 918 1207 935 1216 937 1216 938 1216 940 1216 942 1216 944 1216 975 1207 1065 1216 1069 1191 1067 1155 968 1164 765 1164 754 1157 749 1153 748 1153 746 1153 744 1153 687 1157 649 1160 638 1158 616 1152 614 1152 612 1152 482 1158 482 1186"/></Shape>
+            <String CONTENT="Milost boz̃íe se wṡemi wanni amen Pr̃ed" HPOS="480" VPOS="1152" WIDTH="589" HEIGHT="64"/>
+          </TextLine>
+          <TextLine ID="eSc_line_96804ff0" TAGREFS="LT11538" BASELINE="484 1223 1048 1223" HPOS="484" VPOS="1197" WIDTH="564" HEIGHT="53">
+            <Shape><Polygon POINTS="484 1223 484 1238 503 1249 505 1249 506 1250 746 1250 746 1249 748 1249 749 1249 749 1247 758 1240 829 1240 838 1247 838 1249 840 1249 841 1249 843 1249 952 1240 970 1249 971 1249 973 1249 1048 1238 1048 1223 1048 1200 484 1197 484 1223"/></Shape>
+            <String CONTENT="mluwa so Ieronya w knihy Skutkow." HPOS="484" VPOS="1197" WIDTH="564" HEIGHT="53"/>
+          </TextLine>
+          <TextLine ID="eSc_line_7a628038" TAGREFS="LT11538" BASELINE="781 1261 1072 1264" HPOS="781" VPOS="1224" WIDTH="291" HEIGHT="65">
+            <Shape><Polygon POINTS="781 1224 781 1261 781 1285 805 1278 822 1285 824 1287 826 1287 827 1289 1070 1289 1072 1264 1069 1230 838 1231 791 1224 781 1224"/></Shape>
+            <String CONTENT="Kut aposstolskych" HPOS="781" VPOS="1224" WIDTH="291" HEIGHT="65"/>
+          </TextLine>
+          <TextLine ID="eSc_line_f2907d16" TAGREFS="LT11538" BASELINE="786 1299 1063 1302" HPOS="784" VPOS="1264" WIDTH="279" HEIGHT="61">
+            <Shape><Polygon POINTS="786 1299 784 1315 819 1325 820 1325 822 1325 1062 1323 1063 1302 1063 1278 997 1268 996 1268 926 1271 834 1275 786 1264 786 1299"/></Shape>
+            <String CONTENT="kowe apoṡtols̃ti na" HPOS="784" VPOS="1264" WIDTH="279" HEIGHT="61"/>
+          </TextLine>
+          <TextLine ID="eSc_line_c652ccbf" TAGREFS="LT11538" BASELINE="786 1337 1056 1344" HPOS="784" VPOS="1301" WIDTH="272" HEIGHT="60">
+            <Shape><Polygon POINTS="786 1337 784 1361 1055 1361 1056 1344 1055 1313 855 1313 786 1301 786 1337"/></Shape>
+            <String CONTENT="hym zagste zdagi se" HPOS="784" VPOS="1301" WIDTH="272" HEIGHT="60"/>
+          </TextLine>
+          <TextLine ID="eSc_line_098f79d9" TAGREFS="LT11538" BASELINE="786 1377 1050 1382" HPOS="784" VPOS="1351" WIDTH="266" HEIGHT="52">
+            <Shape><Polygon POINTS="786 1377 784 1401 1046 1403 1050 1382 1048 1356 786 1351 786 1377"/></Shape>
+            <String CONTENT="wznieti smyslem" HPOS="784" VPOS="1351" WIDTH="266" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_7324b206" TAGREFS="LT11538" BASELINE="784 1414 1055 1419" HPOS="782" VPOS="1389" WIDTH="273" HEIGHT="54">
+            <Shape><Polygon POINTS="784 1414 782 1429 874 1443 876 1443 1053 1434 1055 1419 1055 1391 784 1389 784 1414"/></Shape>
+            <String CONTENT="a narozugitie czier" HPOS="782" VPOS="1389" WIDTH="273" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_ae13bb4c" TAGREFS="LT11538" BASELINE="786 1457 1056 1457" HPOS="786" VPOS="1422" WIDTH="270" HEIGHT="61">
+            <Shape><Polygon POINTS="786 1457 786 1473 1055 1483 1056 1457 1056 1424 786 1422 786 1457"/></Shape>
+            <String CONTENT="kwe mladost tkati" HPOS="786" VPOS="1422" WIDTH="270" HEIGHT="61"/>
+          </TextLine>
+          <TextLine ID="eSc_line_f7354a1a" TAGREFS="LT11538" BASELINE="786 1492 1046 1495" HPOS="784" VPOS="1459" WIDTH="262" HEIGHT="55">
+            <Shape><Polygon POINTS="786 1492 784 1514 1044 1509 1046 1495 1044 1464 786 1459 786 1492"/></Shape>
+            <String CONTENT="Ale aċ pozname" HPOS="784" VPOS="1459" WIDTH="262" HEIGHT="55"/>
+          </TextLine>
+          <TextLine ID="eSc_line_201e3b7d" TAGREFS="LT11538" BASELINE="768 1530 1063 1533" HPOS="767" VPOS="1504" WIDTH="296" HEIGHT="54">
+            <Shape><Polygon POINTS="1055 1505 775 1504 768 1514 768 1530 767 1556 1060 1558 1063 1533 1062 1516 1055 1505"/></Shape>
+            <String CONTENT="pisaṙe gich lukaṡe" HPOS="767" VPOS="1504" WIDTH="296" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_81ee4b43" TAGREFS="LT11538" BASELINE="484 1566 1065 1575" HPOS="482" VPOS="1532" WIDTH="583" HEIGHT="69">
+            <Shape><Polygon POINTS="727 1533 709 1535 706 1535 697 1542 695 1544 631 1544 628 1542 619 1538 605 1540 588 1540 570 1542 553 1542 536 1544 518 1544 501 1545 484 1542 484 1566 482 1590 1043 1601 1044 1601 1046 1601 1063 1592 1065 1575 1063 1547 961 1547 959 1545 952 1538 952 1537 951 1537 949 1537 947 1537 805 1544 782 1544 781 1544 772 1535 772 1533 770 1533 768 1533 737 1532 727 1533"/></Shape>
+            <String CONTENT="byti lekaṙem.gehoz̃to chwala ḡt we c̃teni" HPOS="482" VPOS="1532" WIDTH="583" HEIGHT="69"/>
+          </TextLine>
+          <TextLine ID="eSc_line_602d681e" TAGREFS="LT11538" BASELINE="482 1608 1048 1613" HPOS="480" VPOS="1582" WIDTH="568" HEIGHT="50">
+            <Shape><Polygon POINTS="482 1599 482 1608 480 1630 1044 1632 1048 1613 1046 1587 491 1582 482 1599"/></Shape>
+            <String CONTENT="pilnie znamenati budem spolu wṡecka" HPOS="480" VPOS="1582" WIDTH="568" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_9fce737f" TAGREFS="LT11538" BASELINE="482 1646 1093 1651" HPOS="480" VPOS="1620" WIDTH="613" HEIGHT="59">
+            <Shape><Polygon POINTS="1089 1643 1084 1623 482 1620 482 1646 480 1674 836 1677 838 1677 871 1670 888 1667 912 1670 980 1679 982 1679 1091 1667 1093 1651 1091 1641 1089 1643"/></Shape>
+            <String CONTENT="slowá geo duṡe neduz̃iwe byti lekar̃stwíe" HPOS="480" VPOS="1620" WIDTH="613" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_a1d39492" TAGREFS="LT11538" BASELINE="859 1689 1072 1688" HPOS="857" VPOS="1653" WIDTH="215" HEIGHT="62">
+            <Shape><Polygon POINTS="859 1689 862 1715 876 1705 938 1705 945 1712 947 1712 947 1714 949 1714 951 1714 952 1714 1070 1707 1072 1688 1067 1653 857 1658 859 1689"/></Shape>
+            <String CONTENT="Ryní zagiste" HPOS="857" VPOS="1653" WIDTH="215" HEIGHT="62"/>
+          </TextLine>
+          <TextLine ID="eSc_line_78cc2df8" TAGREFS="LT11538" BASELINE="859 1726 1063 1729" HPOS="857" VPOS="1698" WIDTH="206" HEIGHT="54">
+            <Shape><Polygon POINTS="859 1726 857 1752 1062 1750 1063 1729 1060 1698 859 1698 859 1726"/></Shape>
+            <String CONTENT="r̃ecz sem uc̃inil" HPOS="857" VPOS="1698" WIDTH="206" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_3eceb0e6" TAGREFS="LT11538" BASELINE="859 1766 1077 1773" HPOS="857" VPOS="1740" WIDTH="220" HEIGHT="55">
+            <Shape><Polygon POINTS="859 1766 857 1788 1074 1795 1077 1773 1074 1740 859 1740 859 1766"/></Shape>
+            <String CONTENT="o wṡech wiecech" HPOS="857" VPOS="1740" WIDTH="220" HEIGHT="55"/>
+          </TextLine>
+          <TextLine ID="eSc_line_8a6e9f87" TAGREFS="LT11538" BASELINE="860 1806 1063 1809" HPOS="859" VPOS="1773" WIDTH="204" HEIGHT="59">
+            <Shape><Polygon POINTS="860 1806 859 1828 1060 1832 1063 1809 1060 1773 860 1774 860 1806"/></Shape>
+            <String CONTENT="o teosile ktereż" HPOS="859" VPOS="1773" WIDTH="204" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_819eec8e" TAGREFS="LT11538" BASELINE="859 1842 1051 1846" HPOS="857" VPOS="1816" WIDTH="194" HEIGHT="47">
+            <Shape><Polygon POINTS="859 1842 857 1859 1048 1863 1051 1846 1050 1820 859 1816 859 1842"/></Shape>
+            <String CONTENT="poc̃al gez̃iss" HPOS="857" VPOS="1816" WIDTH="194" HEIGHT="47"/>
+          </TextLine>
+          <TextLine ID="eSc_line_e6811b1d" TAGREFS="LT11538" BASELINE="860 1882 1053 1882" HPOS="860" VPOS="1851" WIDTH="193" HEIGHT="50">
+            <Shape><Polygon POINTS="860 1882 860 1896 1051 1901 1053 1882 1051 1851 860 1851 860 1882"/></Shape>
+            <String CONTENT="c̃initi wċiti" HPOS="860" VPOS="1851" WIDTH="193" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_665ef338" TAGREFS="LT11538" BASELINE="860 1920 1050 1920" HPOS="860" VPOS="1894" WIDTH="190" HEIGHT="49">
+            <Shape><Polygon POINTS="860 1920 860 1943 1050 1936 1050 1920 1050 1894 860 1894 860 1920"/></Shape>
+            <String CONTENT="az̃ do dne kte" HPOS="860" VPOS="1894" WIDTH="190" HEIGHT="49"/>
+          </TextLine>
+          <TextLine ID="eSc_line_9428dfda" TAGREFS="LT11538" BASELINE="864 1957 1069 1960" HPOS="862" VPOS="1927" WIDTH="207" HEIGHT="57">
+            <Shape><Polygon POINTS="864 1957 862 1972 973 1984 975 1984 1067 1976 1069 1960 1067 1931 864 1927 864 1957"/></Shape>
+            <String CONTENT="rehoz̃to pṙika" HPOS="862" VPOS="1927" WIDTH="207" HEIGHT="57"/>
+          </TextLine>
+          <TextLine ID="eSc_line_ea4d8c3d" TAGREFS="LT11538" BASELINE="862 1996 1070 1996" HPOS="862" VPOS="1969" WIDTH="208" HEIGHT="45">
+            <Shape><Polygon POINTS="862 1996 862 2010 1069 2014 1070 1996 1070 1969 862 1969 862 1996"/></Shape>
+            <String CONTENT="za apoṡtolō" HPOS="862" VPOS="1969" WIDTH="208" HEIGHT="45"/>
+          </TextLine>
+          <TextLine ID="eSc_line_4b71332e" TAGREFS="LT11538" BASELINE="859 2031 1051 2035" HPOS="857" VPOS="1995" WIDTH="194" HEIGHT="59">
+            <Shape><Polygon POINTS="911 1998 893 1998 876 1998 874 1995 859 1995 859 2031 857 2054 1050 2052 1051 2035 1051 2007 912 1998 911 1998"/></Shape>
+            <String CONTENT="skrze ducha" HPOS="857" VPOS="1995" WIDTH="194" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_9c85c8ad" TAGREFS="LT11538" BASELINE="480 2069 1063 2075" HPOS="479" VPOS="2042" WIDTH="584" HEIGHT="52">
+            <Shape><Polygon POINTS="810 2047 793 2047 775 2047 758 2047 741 2047 723 2047 706 2047 689 2047 671 2047 654 2047 636 2047 619 2047 602 2047 584 2047 567 2047 550 2047 532 2047 515 2047 498 2047 480 2047 480 2069 479 2088 1060 2094 1063 2075 1063 2043 824 2042 810 2047"/></Shape>
+            <String CONTENT="swateo kteréz̃ ḡt wywolil wzat ḡt.Gímz̃" HPOS="479" VPOS="2042" WIDTH="584" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_9cd8218e" TAGREFS="LT11538" BASELINE="484 2108 1063 2113" HPOS="482" VPOS="2078" WIDTH="581" HEIGHT="52">
+            <Shape><Polygon POINTS="484 2108 482 2123 489 2130 491 2130 492 2130 494 2130 1062 2127 1063 2113 1063 2082 484 2078 484 2108"/></Shape>
+            <String CONTENT="to ḡt y dawal sam se z̃iwa po umuċeni swē" HPOS="482" VPOS="2078" WIDTH="581" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_8b484ed2" TAGREFS="LT11538" BASELINE="482 2142 1044 2146" HPOS="480" VPOS="2111" WIDTH="564" HEIGHT="54">
+            <Shape><Polygon POINTS="763 2111 761 2111 482 2116 482 2142 480 2160 1041 2165 1044 2146 1043 2121 798 2121 793 2120 765 2111 763 2111"/></Shape>
+            <String CONTENT="we mnohich dowoḋiech pṙes c̃tyṙidceti" HPOS="480" VPOS="2111" WIDTH="564" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_cf148531" TAGREFS="LT11538" BASELINE="482 2182 1067 2189" HPOS="480" VPOS="2147" WIDTH="587" HEIGHT="65">
+            <Shape><Polygon POINTS="480 2203 1001 2203 1044 2212 1046 2212 1048 2212 1065 2201 1067 2189 1065 2163 744 2151 742 2151 711 2153 654 2158 635 2151 630 2149 628 2149 626 2149 598 2151 503 2156 484 2147 482 2182 480 2203"/></Shape>
+            <String CONTENT="dnow ukazuge se gim.a mluwie o kralow" HPOS="480" VPOS="2147" WIDTH="587" HEIGHT="65"/>
+          </TextLine>
+          <TextLine ID="eSc_line_6721042a" TAGREFS="LT11538" BASELINE="482 2219 1065 2227" HPOS="480" VPOS="2184" WIDTH="585" HEIGHT="66">
+            <Shape><Polygon POINTS="949 2189 947 2189 945 2189 871 2198 859 2198 853 2196 827 2187 826 2187 824 2187 822 2187 789 2196 784 2196 602 2196 598 2193 588 2184 586 2184 584 2184 583 2184 482 2189 482 2219 480 2236 487 2243 487 2245 489 2245 491 2245 600 2246 602 2246 695 2238 734 2248 735 2248 737 2248 739 2248 777 2239 874 2250 876 2250 878 2250 879 2250 893 2241 992 2250 994 2250 1063 2241 1065 2227 1056 2199 1003 2191 1001 2191 961 2198 951 2189 949 2189"/></Shape>
+            <String CONTENT="stwi bożiem.A poged s ním pṙikazal ḡt" HPOS="480" VPOS="2184" WIDTH="585" HEIGHT="66"/>
+          </TextLine>
+          <TextLine ID="eSc_line_f2a0ac0e" TAGREFS="LT11538" BASELINE="477 2260 1065 2265" HPOS="475" VPOS="2234" WIDTH="590" HEIGHT="50">
+            <Shape><Polygon POINTS="477 2260 475 2274 508 2284 510 2284 511 2284 1063 2283 1065 2265 1053 2238 477 2234 477 2260"/></Shape>
+            <String CONTENT="gím ot geruzalea aby neotchazeli ale c̃a" HPOS="475" VPOS="2234" WIDTH="590" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_fc8af0c7" TAGREFS="LT11538" BASELINE="477 2297 1058 2304" HPOS="475" VPOS="2262" WIDTH="583" HEIGHT="64">
+            <Shape><Polygon POINTS="475 2316 1055 2326 1058 2304 1056 2274 628 2274 614 2264 612 2264 610 2264 609 2264 598 2264 511 2271 479 2262 477 2297 475 2316"/></Shape>
+            <String CONTENT="kali zaslibenie otcowa ktereż ste wece sly" HPOS="475" VPOS="2262" WIDTH="583" HEIGHT="64"/>
+          </TextLine>
+          <TextLine ID="eSc_line_4706ce6d" TAGREFS="LT11538" BASELINE="479 2340 1051 2340" HPOS="479" VPOS="2305" WIDTH="572" HEIGHT="56">
+            <Shape><Polygon POINTS="479 2340 479 2361 1051 2356 1051 2340 1051 2309 479 2305 479 2340"/></Shape>
+            <String CONTENT="slyṡeli skrze usta ma Neb lan zagte kr̃til" HPOS="479" VPOS="2305" WIDTH="572" HEIGHT="56"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5f7001b9" TAGREFS="LT11538" BASELINE="479 2376 1053 2376" HPOS="479" VPOS="2345" WIDTH="574" HEIGHT="51">
+            <Shape><Polygon POINTS="479 2376 479 2396 1053 2396 1053 2376 1051 2345 479 2350 479 2376"/></Shape>
+            <String CONTENT="ḡt wodu.ale wy kṙtieni budete.duchem" HPOS="479" VPOS="2345" WIDTH="574" HEIGHT="51"/>
+          </TextLine>
+          <TextLine ID="eSc_line_83882b24" TAGREFS="LT11538" BASELINE="479 2411 1055 2418" HPOS="477" VPOS="2378" WIDTH="578" HEIGHT="59">
+            <Shape><Polygon POINTS="479 2378 479 2411 477 2423 511 2434 513 2434 515 2434 609 2427 617 2427 626 2427 683 2435 685 2437 1053 2437 1055 2418 1055 2392 902 2382 900 2382 834 2385 775 2389 767 2383 761 2380 760 2380 758 2380 756 2380 682 2382 518 2385 487 2378 479 2378"/></Shape>
+            <String CONTENT="swatym nepo mnohích dnech tiechto Te" HPOS="477" VPOS="2378" WIDTH="578" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5f996667" TAGREFS="LT11538" BASELINE="479 2448 1062 2455" HPOS="477" VPOS="2415" WIDTH="585" HEIGHT="62">
+            <Shape><Polygon POINTS="479 2448 477 2468 487 2475 489 2475 491 2475 492 2475 605 2468 623 2477 624 2477 626 2477 1060 2472 1062 2455 1053 2425 479 2415 479 2448"/></Shape>
+            <String CONTENT="hdy kter̃iż se biechu seṡli tazachu ho r̃kuce" HPOS="477" VPOS="2415" WIDTH="585" HEIGHT="62"/>
+          </TextLine>
+          <TextLine ID="eSc_line_38970597" TAGREFS="LT11538" BASELINE="479 2487 1062 2491" HPOS="477" VPOS="2458" WIDTH="585" HEIGHT="50">
+            <Shape><Polygon POINTS="479 2487 477 2505 1058 2508 1062 2491 1053 2465 479 2458 479 2487"/></Shape>
+            <String CONTENT="pane w tento li c̃as nawratís̃ kralow" HPOS="477" VPOS="2458" WIDTH="585" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_e85aa4a9" TAGREFS="LT11538" BASELINE="479 2526 1069 2533" HPOS="477" VPOS="2498" WIDTH="592" HEIGHT="50">
+            <Shape><Polygon POINTS="479 2526 477 2541 1065 2548 1069 2533 1069 2501 479 2498 479 2526"/></Shape>
+            <String CONTENT="stwie izrahelske Y ṙekl ḡt gim Neníe wa" HPOS="477" VPOS="2498" WIDTH="592" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_c957546d" TAGREFS="LT11538" BASELINE="479 2566 1050 2569" HPOS="477" VPOS="2540" WIDTH="573" HEIGHT="48">
+            <Shape><Polygon POINTS="479 2566 477 2588 1048 2585 1050 2569 1048 2543 479 2540 479 2566"/></Shape>
+            <String CONTENT="ṡíe znati ċasy nebo pṙiċasie kteréżto ḡt" HPOS="477" VPOS="2540" WIDTH="573" HEIGHT="48"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5f274b7f" TAGREFS="LT11538" BASELINE="470 2607 1050 2607" HPOS="470" VPOS="2576" WIDTH="580" HEIGHT="49">
+            <Shape><Polygon POINTS="470 2607 470 2623 1048 2625 1050 2607 1048 2576 470 2579 470 2607"/></Shape>
+            <String CONTENT="poloz̃il otec w swe moci.ale wezmete" HPOS="470" VPOS="2576" WIDTH="580" HEIGHT="49"/>
+          </TextLine>
+          <TextLine ID="eSc_line_06b44636" TAGREFS="LT11538" BASELINE="475 2642 1063 2647" HPOS="473" VPOS="2616" WIDTH="590" HEIGHT="68">
+            <Shape><Polygon POINTS="475 2642 473 2678 553 2680 555 2680 557 2680 562 2678 581 2670 612 2678 624 2680 626 2680 628 2680 647 2677 680 2671 730 2677 789 2682 791 2682 840 2675 862 2671 866 2675 871 2682 872 2682 872 2684 874 2684 876 2684 878 2684 879 2684 899 2675 900 2673 914 2673 1015 2684 1017 2684 1018 2684 1062 2671 1063 2647 1063 2618 475 2616 475 2642"/></Shape>
+            <String CONTENT="moc pṙichazegicieo ducha swateo w was" HPOS="473" VPOS="2616" WIDTH="590" HEIGHT="68"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="1032" VPOS="145" WIDTH="179" HEIGHT="68" ID="eSc_textblock_00b5fbb2" TAGREFS="BT27696">
+          <Shape><Polygon POINTS="1056 145 1197 152 1211 199 1053 213 1032 180 1056 145"/></Shape>
+          <TextLine ID="eSc_line_829e70c9" TAGREFS="LT11538" BASELINE="1039 190 1209 190" HPOS="1039" VPOS="138" WIDTH="170" HEIGHT="94">
+            <Shape><Polygon POINTS="1195 156 1178 150 1161 150 1143 149 1126 149 1109 147 1091 147 1074 145 1058 145 1055 145 1039 187 1039 190 1039 230 1207 232 1209 190 1209 140 1195 138 1195 156"/></Shape>
+            <String CONTENT="Skutkowe" HPOS="1039" VPOS="138" WIDTH="170" HEIGHT="94"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="1164" VPOS="347" WIDTH="670" HEIGHT="2323" ID="eSc_textblock_5f414d49" TAGREFS="BT27696">
+          <Shape><Polygon POINTS="1209 347 1806 360 1806 782 1834 825 1806 1221 1827 1276 1806 2663 1282 2670 1199 2649 1199 2505 1164 2477 1240 2434 1240 2401 1178 2343 1199 2267 1209 347"/></Shape>
+          <TextLine ID="eSc_line_eeb9355a" TAGREFS="LT11538" BASELINE="1209 373 1796 379" HPOS="1207" VPOS="348" WIDTH="589" HEIGHT="57">
+            <Shape><Polygon POINTS="1782 359 1765 359 1747 359 1730 359 1712 357 1695 357 1678 357 1660 357 1643 357 1626 355 1608 355 1591 355 1574 355 1556 355 1539 353 1522 353 1504 353 1487 353 1470 353 1452 352 1435 352 1417 352 1400 352 1383 352 1365 350 1348 350 1331 350 1313 350 1296 350 1279 348 1261 348 1244 348 1227 348 1209 348 1209 373 1207 393 1487 402 1489 402 1490 402 1492 402 1501 395 1502 393 1504 395 1516 404 1518 404 1520 404 1522 404 1631 395 1643 395 1645 395 1655 405 1657 405 1659 405 1660 405 1794 395 1796 379 1794 359 1782 359"/></Shape>
+            <String CONTENT="a budete mñe swiedkowe w geruzalee y we" HPOS="1207" VPOS="348" WIDTH="589" HEIGHT="57"/>
+          </TextLine>
+          <TextLine ID="eSc_line_c592bcca" TAGREFS="LT11538" BASELINE="1209 416 1799 421" HPOS="1207" VPOS="378" WIDTH="592" HEIGHT="64">
+            <Shape><Polygon POINTS="1209 416 1207 432 1235 442 1237 442 1239 442 1798 440 1799 421 1796 383 1409 390 1400 386 1390 378 1388 378 1386 378 1265 378 1263 378 1209 386 1209 416"/></Shape>
+            <String CONTENT="wṡem żidowstwu y w samar̃i az̃ do posledku" HPOS="1207" VPOS="378" WIDTH="592" HEIGHT="64"/>
+          </TextLine>
+          <TextLine ID="eSc_line_57c95037" TAGREFS="LT11538" BASELINE="1209 456 1791 461" HPOS="1207" VPOS="419" WIDTH="584" HEIGHT="58">
+            <Shape><Polygon POINTS="1207 471 1787 477 1791 461 1787 425 1610 432 1407 421 1402 421 1400 421 1397 421 1237 428 1211 419 1209 456 1207 471"/></Shape>
+            <String CONTENT="zemie A kdiż ḡt ty wieci powiediel ani to" HPOS="1207" VPOS="419" WIDTH="584" HEIGHT="58"/>
+          </TextLine>
+          <TextLine ID="eSc_line_4ae9df3f" TAGREFS="LT11538" BASELINE="1209 494 1789 499" HPOS="1207" VPOS="464" WIDTH="582" HEIGHT="59">
+            <Shape><Polygon POINTS="1209 494 1207 510 1240 520 1242 520 1244 520 1364 515 1395 513 1398 515 1405 522 1407 522 1409 522 1411 522 1480 517 1516 515 1785 523 1789 499 1785 464 1209 466 1209 494"/></Shape>
+            <String CONTENT="widie pozdwiżen ḡt a oblak gey pr̃iyal" HPOS="1207" VPOS="464" WIDTH="582" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5136ba57" TAGREFS="LT11538" BASELINE="1209 530 1784 537" HPOS="1207" VPOS="504" WIDTH="577" HEIGHT="51">
+            <Shape><Polygon POINTS="1209 530 1207 548 1780 555 1784 537 1782 511 1209 504 1209 530"/></Shape>
+            <String CONTENT="W oc̃i gich.A kdiz̃ patṙíechu naṅ angle do" HPOS="1207" VPOS="504" WIDTH="577" HEIGHT="51"/>
+          </TextLine>
+          <TextLine ID="eSc_line_47697c2b" TAGREFS="LT11538" BASELINE="1209 570 1791 574" HPOS="1207" VPOS="544" WIDTH="584" HEIGHT="52">
+            <Shape><Polygon POINTS="1209 570 1207 586 1237 596 1239 596 1240 596 1789 593 1791 574 1789 548 1209 544 1209 570"/></Shape>
+            <String CONTENT="nebe.ay dwa muz̃e stala sta podle nich w" HPOS="1207" VPOS="544" WIDTH="584" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_258b6c79" TAGREFS="LT11538" BASELINE="1211 612 1799 612" HPOS="1211" VPOS="588" WIDTH="590" HEIGHT="45">
+            <Shape><Polygon POINTS="1211 633 1799 633 1801 620 1799 588 1211 588 1211 612"/></Shape>
+            <String CONTENT="bielem ruṡe a ṙekli su.Muz̃íe galileys̃ti co" HPOS="1211" VPOS="588" WIDTH="590" HEIGHT="45"/>
+          </TextLine>
+          <TextLine ID="eSc_line_7de0bdaf" TAGREFS="LT11538" BASELINE="1209 652 1809 652" HPOS="1209" VPOS="621" WIDTH="599" HEIGHT="53">
+            <Shape><Polygon POINTS="1209 669 1801 674 1808 640 1799 621 1209 624 1209 652"/></Shape>
+            <String CONTENT="stogite patṙiece w nebe.tento geżíṡ kteryz̃" HPOS="1209" VPOS="621" WIDTH="599" HEIGHT="53"/>
+          </TextLine>
+          <TextLine ID="eSc_line_4963c353" TAGREFS="LT11538" BASELINE="1209 687 1789 690" HPOS="1207" VPOS="659" WIDTH="582" HEIGHT="52">
+            <Shape><Polygon POINTS="1209 687 1207 702 1228 711 1230 711 1232 711 1787 706 1789 690 1787 662 1209 659 1209 687"/></Shape>
+            <String CONTENT="wzat ḡt od was do nebe takt ḡt pr̃igde" HPOS="1207" VPOS="659" WIDTH="582" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_678539a1" TAGREFS="LT11538" BASELINE="1209 725 1801 732" HPOS="1207" VPOS="695" WIDTH="594" HEIGHT="59">
+            <Shape><Polygon POINTS="1209 725 1207 742 1216 749 1218 749 1220 749 1221 749 1343 742 1357 742 1798 754 1801 732 1799 699 1209 695 1209 725"/></Shape>
+            <String CONTENT="iákoż ste widieli geo an gde.do nebe Tehdy" HPOS="1207" VPOS="695" WIDTH="594" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_1bb473b9" TAGREFS="LT11538" BASELINE="1209 763 1791 766" HPOS="1207" VPOS="737" WIDTH="584" HEIGHT="52">
+            <Shape><Polygon POINTS="1209 763 1207 782 1218 789 1220 789 1221 789 1223 789 1789 782 1791 766 1789 737 1209 737 1209 763"/></Shape>
+            <String CONTENT="wratili su se do geruzalea ot hory ḡto slo" HPOS="1207" VPOS="737" WIDTH="584" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_7bc3e046" TAGREFS="LT11538" BASELINE="1207 801 1791 805" HPOS="1206" VPOS="772" WIDTH="585" HEIGHT="57">
+            <Shape><Polygon POINTS="1207 801 1206 817 1499 829 1501 829 1789 820 1791 805 1787 772 1207 775 1207 801"/></Shape>
+            <String CONTENT="we olíwetska genż ḡt podle geruzalea" HPOS="1206" VPOS="772" WIDTH="585" HEIGHT="57"/>
+          </TextLine>
+          <TextLine ID="eSc_line_f4c6afe1" TAGREFS="LT11538" BASELINE="1209 839 1820 843" HPOS="1207" VPOS="815" WIDTH="613" HEIGHT="47">
+            <Shape><Polygon POINTS="1209 839 1207 862 1818 862 1820 843 1818 818 1209 815 1209 839"/></Shape>
+            <String CONTENT="soboty magic cestu.A kdiz̃ wgídechu do we" HPOS="1207" VPOS="815" WIDTH="613" HEIGHT="47"/>
+          </TextLine>
+          <TextLine ID="eSc_line_540b044c" TAGREFS="LT11538" BASELINE="1209 877 1798 884" HPOS="1207" VPOS="850" WIDTH="591" HEIGHT="55">
+            <Shape><Polygon POINTS="1209 877 1207 896 1218 903 1220 903 1221 903 1794 905 1798 884 1794 850 1209 850 1209 877"/></Shape>
+            <String CONTENT="c̃er̃adla wstupili su tu kdez̃ pṙebywachu" HPOS="1207" VPOS="850" WIDTH="591" HEIGHT="55"/>
+          </TextLine>
+          <TextLine ID="eSc_line_84d96ee2" TAGREFS="LT11538" BASELINE="1207 916 1818 912" HPOS="1206" VPOS="890" WIDTH="612" HEIGHT="46">
+            <Shape><Polygon POINTS="1207 916 1207 935 1815 936 1818 912 1813 890 1206 895 1207 916"/></Shape>
+            <String CONTENT="petr a ian iakub a ondṙeg.filip a tomas̃" HPOS="1206" VPOS="890" WIDTH="612" HEIGHT="46"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5c1d390e" TAGREFS="LT11538" BASELINE="1209 954 1796 961" HPOS="1207" VPOS="924" WIDTH="589" HEIGHT="59">
+            <Shape><Polygon POINTS="1209 954 1207 969 1223 978 1225 978 1227 978 1228 978 1301 969 1357 980 1358 980 1607 973 1718 983 1719 983 1794 973 1796 961 1794 929 1209 924 1209 954"/></Shape>
+            <String CONTENT="bartolomiey a matuṡ iakub alfeow a ṡi" HPOS="1207" VPOS="924" WIDTH="589" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_ea10659a" TAGREFS="LT11538" BASELINE="1209 992 1813 995" HPOS="1207" VPOS="957" WIDTH="606" HEIGHT="56">
+            <Shape><Polygon POINTS="1207 1009 1810 1013 1813 995 1810 961 1513 968 1230 968 1211 957 1209 992 1207 1009"/></Shape>
+            <String CONTENT="mon żelotes a iudas iakubow.A ws̃ickni" HPOS="1207" VPOS="957" WIDTH="606" HEIGHT="56"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5c36256d" TAGREFS="LT11538" BASELINE="1207 1034 1792 1034" HPOS="1207" VPOS="1002" WIDTH="585" HEIGHT="51">
+            <Shape><Polygon POINTS="1207 1034 1207 1053 1792 1053 1792 1034 1791 1002 1207 1006 1207 1034"/></Shape>
+            <String CONTENT="biechu trwagice gednomyslnie na mod" HPOS="1207" VPOS="1002" WIDTH="585" HEIGHT="51"/>
+          </TextLine>
+          <TextLine ID="eSc_line_1ba11a62" TAGREFS="LT11538" BASELINE="1207 1070 1813 1077" HPOS="1206" VPOS="1037" WIDTH="607" HEIGHT="62">
+            <Shape><Polygon POINTS="1808 1047 1207 1037 1207 1070 1206 1086 1539 1098 1541 1098 1648 1091 1652 1091 1674 1099 1676 1099 1678 1099 1811 1091 1813 1077 1811 1063 1808 1047"/></Shape>
+            <String CONTENT="litbie s z̃enami a s marigí matku geżiṡowu" HPOS="1206" VPOS="1037" WIDTH="607" HEIGHT="62"/>
+          </TextLine>
+          <TextLine ID="eSc_line_7562dbd5" TAGREFS="LT11538" BASELINE="1209 1108 1811 1113" HPOS="1207" VPOS="1079" WIDTH="604" HEIGHT="57">
+            <Shape><Polygon POINTS="1804 1084 1209 1079 1209 1108 1207 1124 1218 1132 1220 1132 1221 1132 1223 1132 1378 1124 1407 1134 1409 1134 1411 1134 1412 1134 1435 1126 1475 1134 1476 1134 1607 1126 1652 1136 1653 1136 1655 1136 1810 1126 1811 1113 1810 1089 1804 1084"/></Shape>
+            <String CONTENT="a s bratr̃ími geo W tiech dnech.powstaw" HPOS="1207" VPOS="1079" WIDTH="604" HEIGHT="57"/>
+          </TextLine>
+          <TextLine ID="eSc_line_b5d15bc1" TAGREFS="LT11538" BASELINE="1209 1150 1796 1146" HPOS="1207" VPOS="1120" WIDTH="589" HEIGHT="54">
+            <Shape><Polygon POINTS="1209 1150 1209 1164 1270 1172 1272 1172 1315 1165 1332 1164 1348 1167 1383 1174 1384 1174 1435 1167 1468 1164 1475 1169 1482 1174 1483 1174 1485 1174 1487 1174 1523 1169 1572 1162 1586 1171 1588 1172 1589 1172 1591 1172 1593 1174 1794 1174 1796 1146 1792 1120 1207 1120 1209 1150"/></Shape>
+            <String CONTENT="petr uprostṙed bratr̃i rekl ḡt.A bíes̃e za" HPOS="1207" VPOS="1120" WIDTH="589" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_2c897d4a" TAGREFS="LT11538" BASELINE="1211 1186 1803 1191" HPOS="1209" VPOS="1155" WIDTH="594" HEIGHT="57">
+            <Shape><Polygon POINTS="1211 1186 1209 1200 1237 1211 1239 1211 1240 1212 1801 1212 1803 1191 1801 1162 1211 1155 1211 1186"/></Shape>
+            <String CONTENT="stup liḋi spolu.iako sto a dwadceti Muz̃ie" HPOS="1209" VPOS="1155" WIDTH="594" HEIGHT="57"/>
+          </TextLine>
+          <TextLine ID="eSc_line_2927199f" TAGREFS="LT11538" BASELINE="1209 1226 1787 1226" HPOS="1209" VPOS="1198" WIDTH="578" HEIGHT="45">
+            <Shape><Polygon POINTS="1209 1226 1209 1243 1787 1243 1787 1226 1787 1198 1209 1198 1209 1226"/></Shape>
+            <String CONTENT="bratṙíe muṡi se naplniti pismo ktereż" HPOS="1209" VPOS="1198" WIDTH="578" HEIGHT="45"/>
+          </TextLine>
+          <TextLine ID="eSc_line_81e0a297" TAGREFS="LT11538" BASELINE="1209 1264 1813 1261" HPOS="1207" VPOS="1231" WIDTH="606" HEIGHT="58">
+            <Shape><Polygon POINTS="1806 1231 1207 1237 1209 1264 1209 1289 1811 1278 1813 1261 1808 1237 1806 1231"/></Shape>
+            <String CONTENT="ḡt pṙed pṙedpowiediel.duch swaty skrze usta" HPOS="1207" VPOS="1231" WIDTH="606" HEIGHT="58"/>
+          </TextLine>
+          <TextLine ID="eSc_line_dec57a14" TAGREFS="LT11538" BASELINE="1209 1299 1817 1304" HPOS="1207" VPOS="1264" WIDTH="610" HEIGHT="59">
+            <Shape><Polygon POINTS="1400 1264 1383 1264 1374 1264 1209 1271 1209 1299 1207 1313 1233 1323 1235 1323 1237 1323 1815 1322 1817 1304 1811 1266 1778 1275 1712 1266 1702 1266 1700 1266 1699 1266 1697 1266 1671 1276 1627 1268 1610 1264 1608 1264 1586 1268 1556 1273 1549 1268 1544 1264 1542 1264 1541 1264 1539 1264 1537 1264 1535 1264 1535 1266 1532 1268 1525 1275 1438 1275 1430 1270 1416 1264 1400 1264"/></Shape>
+            <String CONTENT="d/dowa o gadaṡowi genż ḡt byl wodce tiech" HPOS="1207" VPOS="1264" WIDTH="610" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_42887b37" TAGREFS="LT11538" BASELINE="1209 1337 1810 1342" HPOS="1207" VPOS="1301" WIDTH="603" HEIGHT="60">
+            <Shape><Polygon POINTS="1207 1353 1806 1361 1810 1342 1808 1315 1327 1302 1325 1302 1315 1302 1237 1309 1211 1301 1209 1337 1207 1353"/></Shape>
+            <String CONTENT="kterzíz̃ su gimali gez̃íṡe kterýz̃to y z poċten" HPOS="1207" VPOS="1301" WIDTH="603" HEIGHT="60"/>
+          </TextLine>
+          <TextLine ID="eSc_line_8077bf9e" TAGREFS="LT11538" BASELINE="1207 1379 1808 1379" HPOS="1207" VPOS="1344" WIDTH="601" HEIGHT="59">
+            <Shape><Polygon POINTS="1207 1379 1207 1396 1806 1403 1808 1379 1808 1353 1207 1344 1207 1379"/></Shape>
+            <String CONTENT="bieṡe mezi nami a pr̃iyal ḡt los pṙislu" HPOS="1207" VPOS="1344" WIDTH="601" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_0bed339c" TAGREFS="LT11538" BASELINE="1207 1417 1808 1420" HPOS="1206" VPOS="1384" WIDTH="602" HEIGHT="57">
+            <Shape><Polygon POINTS="1207 1417 1206 1434 1804 1441 1808 1420 1806 1389 1207 1384 1207 1417"/></Shape>
+            <String CONTENT="howanie tohoto.A ten zagte obdrżal ḡt" HPOS="1206" VPOS="1384" WIDTH="602" HEIGHT="57"/>
+          </TextLine>
+          <TextLine ID="eSc_line_531d38da" TAGREFS="LT11538" BASELINE="1207 1453 1792 1457" HPOS="1206" VPOS="1427" WIDTH="586" HEIGHT="47">
+            <Shape><Polygon POINTS="1207 1453 1206 1474 1791 1473 1792 1457 1791 1431 1207 1427 1207 1453"/></Shape>
+            <String CONTENT="pole ze mzdy neprawosti.a obiesyw se" HPOS="1206" VPOS="1427" WIDTH="586" HEIGHT="47"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5f25cb1a" TAGREFS="LT11538" BASELINE="1207 1490 1813 1499" HPOS="1206" VPOS="1464" WIDTH="607" HEIGHT="54">
+            <Shape><Polygon POINTS="1207 1490 1206 1514 1810 1518 1813 1499 1811 1467 1207 1464 1207 1490"/></Shape>
+            <String CONTENT="rozpuċil se na dwe a wylila su se wṡecka" HPOS="1206" VPOS="1464" WIDTH="607" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_cf490091" TAGREFS="LT11538" BASELINE="1209 1533 1791 1533" HPOS="1209" VPOS="1507" WIDTH="582" HEIGHT="45">
+            <Shape><Polygon POINTS="1209 1533 1209 1552 1791 1552 1791 1533 1791 1507 1209 1507 1209 1533"/></Shape>
+            <String CONTENT="stṙewa geo a znamo uċinieno ḡt wṡem" HPOS="1209" VPOS="1507" WIDTH="582" HEIGHT="45"/>
+          </TextLine>
+          <TextLine ID="eSc_line_dd0af52a" TAGREFS="LT11538" BASELINE="1209 1570 1804 1573" HPOS="1207" VPOS="1537" WIDTH="597" HEIGHT="59">
+            <Shape><Polygon POINTS="1209 1570 1207 1589 1213 1594 1213 1596 1214 1596 1216 1596 1218 1596 1803 1589 1804 1573 1803 1545 1209 1537 1209 1570"/></Shape>
+            <String CONTENT="pr̃ebywagicȳ w geruzalee tak ze by na" HPOS="1207" VPOS="1537" WIDTH="597" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5b91918d" TAGREFS="LT11538" BASELINE="1207 1606 1794 1611" HPOS="1206" VPOS="1580" WIDTH="588" HEIGHT="52">
+            <Shape><Polygon POINTS="1207 1606 1206 1622 1225 1630 1227 1630 1411 1632 1412 1632 1792 1625 1794 1611 1791 1580 1207 1580 1207 1606"/></Shape>
+            <String CONTENT="zwano bylo pole to iazikem gich achel" HPOS="1206" VPOS="1580" WIDTH="588" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_4646a3bd" TAGREFS="LT11538" BASELINE="1209 1648 1798 1648" HPOS="1209" VPOS="1615" WIDTH="589" HEIGHT="59">
+            <Shape><Polygon POINTS="1209 1648 1209 1665 1763 1674 1765 1674 1766 1674 1798 1663 1798 1648 1798 1615 1209 1615 1209 1648"/></Shape>
+            <String CONTENT="demach to ḡt pole krwe.Neb psano ḡt" HPOS="1209" VPOS="1615" WIDTH="589" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_4ae60bd4" TAGREFS="LT11538" BASELINE="1209 1686 1796 1689" HPOS="1207" VPOS="1653" WIDTH="589" HEIGHT="62">
+            <Shape><Polygon POINTS="1209 1686 1207 1707 1220 1714 1221 1714 1223 1714 1225 1714 1405 1708 1494 1705 1497 1710 1501 1714 1502 1714 1502 1715 1504 1715 1506 1715 1508 1715 1548 1710 1582 1707 1600 1712 1610 1715 1612 1715 1614 1715 1633 1712 1671 1707 1792 1715 1796 1689 1792 1653 1209 1656 1209 1686"/></Shape>
+            <String CONTENT="uo knihach z̃almow Bud̃ pr̃íebytek geo" HPOS="1207" VPOS="1653" WIDTH="589" HEIGHT="62"/>
+          </TextLine>
+          <TextLine ID="eSc_line_b9485c36" TAGREFS="LT11538" BASELINE="1207 1726 1791 1731" HPOS="1206" VPOS="1693" WIDTH="585" HEIGHT="55">
+            <Shape><Polygon POINTS="1207 1726 1206 1748 1789 1747 1791 1731 1789 1705 1671 1695 1669 1695 1619 1703 1614 1703 1612 1703 1600 1693 1598 1693 1596 1693 1594 1693 1537 1702 1535 1702 1534 1702 1499 1693 1497 1693 1496 1693 1207 1698 1207 1726"/></Shape>
+            <String CONTENT="pusty.a nebuḋ kto by pṙebywal w nem" HPOS="1206" VPOS="1693" WIDTH="585" HEIGHT="55"/>
+          </TextLine>
+          <TextLine ID="eSc_line_ace0b6f4" TAGREFS="LT11538" BASELINE="1209 1767 1804 1767" HPOS="1209" VPOS="1735" WIDTH="595" HEIGHT="52">
+            <Shape><Polygon POINTS="1209 1767 1209 1787 1804 1787 1804 1767 1803 1735 1209 1741 1209 1767"/></Shape>
+            <String CONTENT="abiskupste geo wezmi giny Ꝓtz̃ musý" HPOS="1209" VPOS="1735" WIDTH="595" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_d066058d" TAGREFS="LT11538" BASELINE="1209 1807 1806 1807" HPOS="1209" VPOS="1774" WIDTH="597" HEIGHT="54">
+            <Shape><Polygon POINTS="1209 1807 1209 1828 1806 1823 1806 1807 1804 1774 1209 1774 1209 1807"/></Shape>
+            <String CONTENT="z tiechto muz̃ow kterziz̃ s nami gsu shro" HPOS="1209" VPOS="1774" WIDTH="597" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_0610301b" TAGREFS="LT11538" BASELINE="1211 1839 1792 1849" HPOS="1209" VPOS="1809" WIDTH="583" HEIGHT="56">
+            <Shape><Polygon POINTS="1459 1809 1457 1809 1428 1814 1404 1818 1365 1814 1319 1809 1315 1809 1298 1809 1280 1809 1275 1814 1273 1814 1211 1814 1211 1839 1209 1854 1789 1865 1792 1849 1789 1816 1739 1823 1619 1814 1556 1811 1555 1811 1532 1814 1502 1820 1482 1814 1461 1809 1459 1809"/></Shape>
+            <String CONTENT="maz̃d̃íeni we wṡem casu w ṅiemżto ḡt" HPOS="1209" VPOS="1809" WIDTH="583" HEIGHT="56"/>
+          </TextLine>
+          <TextLine ID="eSc_line_1d0a3c1b" TAGREFS="LT11538" BASELINE="1209 1877 1818 1885" HPOS="1207" VPOS="1852" WIDTH="611" HEIGHT="54">
+            <Shape><Polygon POINTS="1209 1877 1207 1892 1452 1906 1454 1906 1817 1901 1818 1885 1818 1854 1209 1852 1209 1877"/></Shape>
+            <String CONTENT="wṡel y wyṡel mezi.nas pan geżiṡ poc̃aw" HPOS="1207" VPOS="1852" WIDTH="611" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_6ad6976d" TAGREFS="LT11538" BASELINE="1209 1915 1792 1922" HPOS="1207" VPOS="1882" WIDTH="585" HEIGHT="54">
+            <Shape><Polygon POINTS="1209 1915 1207 1934 1789 1936 1792 1922 1789 1889 1648 1896 1629 1887 1627 1887 1626 1887 1360 1892 1209 1882 1209 1915"/></Shape>
+            <String CONTENT="ode krutu ianowa aż do dne kterehożto" HPOS="1207" VPOS="1882" WIDTH="585" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_de3ce016" TAGREFS="LT11538" BASELINE="1207 1953 1785 1960" HPOS="1206" VPOS="1927" WIDTH="579" HEIGHT="50">
+            <Shape><Polygon POINTS="1207 1953 1206 1969 1782 1977 1785 1960 1784 1934 1207 1927 1207 1953"/></Shape>
+            <String CONTENT="wzict ḡt ot nás swiedkém.wzkr̃íeṡenie" HPOS="1206" VPOS="1927" WIDTH="579" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_451016ed" TAGREFS="LT11538" BASELINE="1206 1993 1813 2000" HPOS="1204" VPOS="1965" WIDTH="609" HEIGHT="54">
+            <Shape><Polygon POINTS="1206 1993 1204 2005 1230 2016 1232 2016 1233 2016 1296 2009 1298 2009 1357 2017 1358 2017 1412 2010 1421 2010 1810 2019 1813 2000 1813 1972 1206 1965 1206 1993"/></Shape>
+            <String CONTENT="geo s námi byti geden z tíechto.Y postawi" HPOS="1204" VPOS="1965" WIDTH="609" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_8e7a23ef" TAGREFS="LT11538" BASELINE="1207 2029 1784 2033" HPOS="1206" VPOS="1996" WIDTH="578" HEIGHT="58">
+            <Shape><Polygon POINTS="1207 2029 1206 2049 1780 2054 1784 2033 1780 2005 1296 2005 1207 1996 1207 2029"/></Shape>
+            <String CONTENT="li su dwa.iozefa genż slowe barsabas̃" HPOS="1206" VPOS="1996" WIDTH="578" HEIGHT="58"/>
+          </TextLine>
+          <TextLine ID="eSc_line_be15affd" TAGREFS="LT11538" BASELINE="1206 2073 1785 2069" HPOS="1204" VPOS="2043" WIDTH="581" HEIGHT="54">
+            <Shape><Polygon POINTS="1206 2073 1206 2097 1555 2087 1782 2094 1785 2069 1780 2043 1204 2043 1206 2073"/></Shape>
+            <String CONTENT="ḡto pr̃igmie miegieṡe sprawedliwy" HPOS="1204" VPOS="2043" WIDTH="581" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_33a47b3a" TAGREFS="LT11538" BASELINE="1209 2109 1804 2109" HPOS="1209" VPOS="2082" WIDTH="595" HEIGHT="50">
+            <Shape><Polygon POINTS="1209 2109 1209 2127 1803 2132 1804 2109 1803 2082 1209 2083 1209 2109"/></Shape>
+            <String CONTENT="a matiege.A modlece se ṙekli su Ty pae" HPOS="1209" VPOS="2082" WIDTH="595" HEIGHT="50"/>
+          </TextLine>
+          <TextLine ID="eSc_line_254da740" TAGREFS="LT11538" BASELINE="1209 2147 1789 2147" HPOS="1209" VPOS="2121" WIDTH="580" HEIGHT="51">
+            <Shape><Polygon POINTS="1209 2147 1209 2172 1789 2165 1789 2147 1789 2121 1209 2121 1209 2147"/></Shape>
+            <String CONTENT="genz̃ z nás srāe wṡech ukaż kterehos" HPOS="1209" VPOS="2121" WIDTH="580" HEIGHT="51"/>
+          </TextLine>
+          <TextLine ID="eSc_line_b9991ef8" TAGREFS="LT11538" BASELINE="1207 2186 1808 2186" HPOS="1207" VPOS="2153" WIDTH="601" HEIGHT="57">
+            <Shape><Polygon POINTS="1207 2186 1207 2201 1806 2210 1808 2186 1806 2153 1207 2160 1207 2186"/></Shape>
+            <String CONTENT="poywolil z tiechto dwu gednoho aby pr̃i" HPOS="1207" VPOS="2153" WIDTH="601" HEIGHT="57"/>
+          </TextLine>
+          <TextLine ID="eSc_line_2bf875f6" TAGREFS="LT11538" BASELINE="1209 2220 1810 2224" HPOS="1207" VPOS="2187" WIDTH="603" HEIGHT="59">
+            <Shape><Polygon POINTS="1209 2220 1207 2236 1223 2245 1225 2245 1227 2245 1497 2238 1516 2246 1518 2246 1520 2246 1808 2238 1810 2224 1808 2198 1209 2187 1209 2220"/></Shape>
+            <String CONTENT="ial miesto pṙisluhowanie tohoto.a a" HPOS="1207" VPOS="2187" WIDTH="603" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_c97429f5" TAGREFS="LT11538" BASELINE="1207 2262 1792 2262" HPOS="1207" VPOS="2234" WIDTH="585" HEIGHT="42">
+            <Shape><Polygon POINTS="1207 2262 1207 2276 1792 2276 1792 2262 1792 2234 1207 2234 1207 2262"/></Shape>
+            <String CONTENT="poṡtolste z niehoż ḡt pṙestupil gidaṡ a" HPOS="1207" VPOS="2234" WIDTH="585" HEIGHT="42"/>
+          </TextLine>
+          <TextLine ID="eSc_line_1aa7a2ed" TAGREFS="LT11538" BASELINE="1209 2297 1798 2300" HPOS="1207" VPOS="2264" WIDTH="591" HEIGHT="59">
+            <Shape><Polygon POINTS="1678 2264 1676 2264 1674 2264 1664 2264 1607 2272 1584 2265 1579 2264 1577 2264 1575 2264 1574 2264 1565 2265 1539 2272 1532 2265 1530 2264 1529 2264 1527 2264 1525 2264 1523 2264 1518 2265 1504 2272 1492 2267 1485 2264 1473 2264 1466 2267 1454 2272 1350 2272 1346 2269 1341 2264 1331 2264 1329 2264 1322 2269 1317 2271 1209 2271 1209 2297 1207 2312 1272 2323 1273 2323 1796 2319 1798 2300 1794 2264 1693 2272 1680 2264 1678 2264"/></Shape>
+            <String CONTENT="by odṡel na mesto swe I dali su gī losy" HPOS="1207" VPOS="2264" WIDTH="591" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_5d0728c1" TAGREFS="LT11538" BASELINE="1194 2342 1808 2338" HPOS="1192" VPOS="2307" WIDTH="616" HEIGHT="61">
+            <Shape><Polygon POINTS="1194 2342 1194 2368 1312 2368 1313 2368 1315 2368 1315 2366 1329 2354 1417 2364 1419 2364 1476 2354 1509 2364 1511 2364 1513 2364 1515 2364 1516 2364 1518 2364 1537 2352 1643 2361 1664 2363 1666 2363 1808 2357 1808 2338 1804 2307 1192 2307 1194 2342"/></Shape>
+            <String CONTENT="Y spadl ḡt los na matiege y pr̃icten ḡt" HPOS="1192" VPOS="2307" WIDTH="616" HEIGHT="61"/>
+          </TextLine>
+          <TextLine ID="eSc_line_d82c7265" TAGREFS="LT11538" BASELINE="1312 2376 1808 2373" HPOS="1310" VPOS="2343" WIDTH="498" HEIGHT="51">
+            <Shape><Polygon POINTS="1312 2376 1312 2390 1804 2394 1808 2373 1804 2349 1310 2343 1312 2376"/></Shape>
+            <String CONTENT="kdyz̃ se na ii. s gedenasti apoṡtoly" HPOS="1310" VPOS="2343" WIDTH="498" HEIGHT="51"/>
+          </TextLine>
+          <TextLine ID="eSc_line_78074685" TAGREFS="LT11538" BASELINE="1313 2411 1813 2415" HPOS="1312" VPOS="2380" WIDTH="501" HEIGHT="52">
+            <Shape><Polygon POINTS="1313 2411 1312 2425 1810 2432 1813 2415 1810 2380 1313 2380 1313 2411"/></Shape>
+            <String CONTENT="plnilo dnow padesat bieu wṡickni" HPOS="1312" VPOS="2380" WIDTH="501" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_9ad93852" TAGREFS="LT11538" BASELINE="1305 2448 1798 2451" HPOS="1303" VPOS="2422" WIDTH="495" HEIGHT="46">
+            <Shape><Polygon POINTS="1305 2448 1303 2468 1796 2467 1798 2451 1796 2425 1305 2422 1305 2448"/></Shape>
+            <String CONTENT="spolu na tomz̃ miestie Y stal se ḡt" HPOS="1303" VPOS="2422" WIDTH="495" HEIGHT="46"/>
+          </TextLine>
+          <TextLine ID="eSc_line_a9513573" TAGREFS="LT11538" BASELINE="1206 2489 1813 2486" HPOS="1204" VPOS="2453" WIDTH="609" HEIGHT="59">
+            <Shape><Polygon POINTS="1206 2489 1206 2508 1810 2512 1813 2486 1808 2453 1204 2455 1206 2489"/></Shape>
+            <String CONTENT="brzce z nebe z wuk iakożto pṙichazegicie" HPOS="1204" VPOS="2453" WIDTH="609" HEIGHT="59"/>
+          </TextLine>
+          <TextLine ID="eSc_line_a71ef6dc" TAGREFS="LT11538" BASELINE="1209 2526 1796 2529" HPOS="1207" VPOS="2498" WIDTH="589" HEIGHT="52">
+            <Shape><Polygon POINTS="1209 2526 1207 2538 1240 2548 1242 2548 1244 2548 1391 2543 1435 2541 1792 2550 1796 2529 1794 2500 1209 2498 1209 2526"/></Shape>
+            <String CONTENT="duchu prudkeo maplnil ḡt wesken dom" HPOS="1207" VPOS="2498" WIDTH="589" HEIGHT="52"/>
+          </TextLine>
+          <TextLine ID="eSc_line_b5e511b6" TAGREFS="LT11538" BASELINE="1209 2564 1804 2567" HPOS="1207" VPOS="2527" WIDTH="597" HEIGHT="54">
+            <Shape><Polygon POINTS="1702 2529 1572 2533 1485 2536 1456 2531 1435 2527 1433 2527 1431 2527 1423 2531 1405 2538 1247 2538 1216 2527 1209 2527 1209 2564 1207 2581 1803 2579 1804 2567 1803 2540 1704 2529 1702 2529"/></Shape>
+            <String CONTENT="kdez̃to biechu sediece Y ukazali su se ginii" HPOS="1207" VPOS="2527" WIDTH="597" HEIGHT="54"/>
+          </TextLine>
+          <TextLine ID="eSc_line_3c9f6c2a" TAGREFS="LT11538" BASELINE="1209 2600 1804 2605" HPOS="1207" VPOS="2569" WIDTH="597" HEIGHT="57">
+            <Shape><Polygon POINTS="1209 2600 1207 2618 1218 2625 1220 2625 1221 2625 1223 2625 1390 2618 1404 2626 1405 2626 1407 2626 1409 2626 1803 2619 1804 2605 1803 2569 1209 2571 1209 2600"/></Shape>
+            <String CONTENT="roz´dieleni iazikowe iakożto oheṅ a sedl gt" HPOS="1207" VPOS="2569" WIDTH="597" HEIGHT="57"/>
+          </TextLine>
+          <TextLine ID="eSc_line_6bb15545" TAGREFS="LT11538" BASELINE="1209 2642 1804 2642" HPOS="1209" VPOS="2612" WIDTH="595" HEIGHT="80">
+            <Shape><Polygon POINTS="1209 2642 1209 2670 1256 2690 1258 2690 1260 2690 1261 2690 1327 2671 1358 2690 1360 2690 1362 2690 1364 2690 1431 2678 1487 2690 1489 2692 1582 2692 1582 2690 1584 2690 1634 2671 1669 2687 1671 2687 1673 2687 1674 2687 1676 2687 1676 2685 1690 2673 1712 2682 1714 2682 1716 2682 1718 2682 1740 2671 1804 2671 1804 2642 1803 2612 1209 2616 1209 2642"/></Shape>
+            <String CONTENT="na kaz̃dem z nich.y naplñeni su wṡickni" HPOS="1209" VPOS="2612" WIDTH="595" HEIGHT="80"/>
+          </TextLine>
+        </TextBlock>
+        <TextBlock HPOS="1509" VPOS="2796" WIDTH="75" HEIGHT="103" ID="eSc_textblock_9c08a336" TAGREFS="BT27696">
+          <Shape><Polygon POINTS="1522 2796 1577 2810 1584 2899 1509 2899 1522 2796"/></Shape>
+        </TextBlock>
+        <TextBlock HPOS="1836" VPOS="805" WIDTH="12" HEIGHT="5" ID="eSc_textblock_3c94686c" TAGREFS="BT27696">
+          <Shape><Polygon POINTS="1841 805 1848 805 1848 810 1836 810 1841 805"/></Shape>
+        </TextBlock>
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

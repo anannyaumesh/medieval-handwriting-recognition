@@ -1,0 +1,122 @@
+{
+  "in-family": {
+    "n": 4862,
+    "standalone_cer": {
+      "character": 0.41169912102678546
+    },
+    "oracle_cer": 0.41169912102678546,
+    "headroom": 0.0,
+    "joint_error": 0.9728506787330317,
+    "oracle_picks": {
+      "character": 1.0
+    },
+    "output_health": {
+      "character": {
+        "empty_rate": 0.0,
+        "len_ratio": 0.9901477557224606
+      }
+    }
+  },
+  "zero-shot": {
+    "n": 904,
+    "standalone_cer": {
+      "character": 0.433873907850902
+    },
+    "oracle_cer": 0.433873907850902,
+    "headroom": 0.0,
+    "joint_error": 0.9900442477876106,
+    "oracle_picks": {
+      "character": 1.0
+    },
+    "output_health": {
+      "character": {
+        "empty_rate": 0.0,
+        "len_ratio": 0.9858570620403545
+      }
+    }
+  },
+  "cross-family": {
+    "n": 1293,
+    "standalone_cer": {
+      "character": 0.5985873560150299
+    },
+    "oracle_cer": 0.5985873560150299,
+    "headroom": 0.0,
+    "joint_error": 0.9984532095901005,
+    "oracle_picks": {
+      "character": 1.0
+    },
+    "output_health": {
+      "character": {
+        "empty_rate": 0.0,
+        "len_ratio": 1.0277395642978873
+      }
+    }
+  },
+  "_selection": {
+    "character": {
+      "best_epoch": 5,
+      "curve": [
+        {
+          "epoch": 1,
+          "train": 1.794630944389561,
+          "val": 1.0050895247034841
+        },
+        {
+          "epoch": 2,
+          "train": 0.8928887036890146,
+          "val": 0.8243454032690251
+        },
+        {
+          "epoch": 3,
+          "train": 0.72390310016927,
+          "val": 0.7381729579857907
+        },
+        {
+          "epoch": 4,
+          "train": 0.6208689954799573,
+          "val": 0.706055654874704
+        },
+        {
+          "epoch": 5,
+          "train": 0.5634398360514502,
+          "val": 0.6971338816950419
+        }
+      ],
+      "stopped_early": false,
+      "decoding_complete": true
+    }
+  },
+  "_char_unrepresentable": {
+    "in-family": 0.00013412017167380164,
+    "zero-shot": 6.285750204282348e-05,
+    "cross-family": 0.003141490257273727
+  },
+  "_runtime_h": 2.76,
+  "_config": {
+    "n_train": 120871,
+    "n_val": 1999,
+    "epochs": 5,
+    "block": 1024,
+    "cap_percentile": 99.9,
+    "d_model": 768,
+    "layers": 6,
+    "heads": 12,
+    "batch": 16,
+    "lr": 0.0001,
+    "warmup": 0.1,
+    "label_smoothing": 0.0,
+    "variants": [
+      "character"
+    ],
+    "band_rows": [
+      6,
+      18
+    ],
+    "seed": 13,
+    "smoke": false,
+    "vocab_sizes": {
+      "character": 221
+    }
+  }
+}

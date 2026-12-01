@@ -1,0 +1,12 @@
+# analysis notebooks (01 to 10)
+numpy
+python-Levenshtein
+tokenizers
+scikit-learn
+jupyter
+
+# only for ablation/ablation.py (trained on Kaggle, not needed to reproduce the paper)
+# torch
+# transformers
+# datasets
+# pillow

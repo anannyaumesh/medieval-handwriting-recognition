@@ -1,0 +1,14 @@
+{
+ "manuscripts": 300,
+ "pages": 2235,
+ "pages_definition": "XML page files containing at least one TextLine",
+ "xml_files": 2236,
+ "image_files": 2236,
+ "raw_lines": 151225,
+ "kept_lines": 146518,
+ "per_language_raw": {"Castilian": 33805, "French": 58002, "Latin": 48162, "Italian": 8112, "Catalan": 1597, "Gallician": 547, "Venitian": 261, "Navarrese": 739},
+ "per_language_kept": {"Castilian": 33688, "French": 56363, "Latin": 45461, "Italian": 7904, "Catalan": 1581, "Gallician": 544, "Venitian": 245, "Navarrese": 732},
+ "kept_characters_nfc_casefolded": 5338630,
+ "distinct_symbols_nfc_casefolded": 242,
+ "_provenance": "kaggle_verify_corpus.py on /kaggle/input/competitions/dtsc-411-spring-2026/train, run 2026-10-31"
+}

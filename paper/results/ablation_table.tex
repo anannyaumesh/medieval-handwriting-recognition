@@ -1,0 +1,22 @@
+% Generated from results/09_vocabulary_ablation.json (notebook 09). Do not edit numbers by hand.
+\begin{table}[t]
+\centering\small
+\caption{Controlled output-vocabulary ablation. All decoders share one frozen TrOCR encoder (\texttt{tridis\_HTR}), the same 6-layer decoder, training data and schedule; only the output vocabulary differs. Macro CER (\%) and relative per-line selection headroom (\%), with 95\% page-level cluster-bootstrap intervals. Absolute CER is high because the encoder is frozen; the comparison is relative.}
+\label{tab:vocab-ablation}
+\begin{tabular}{lccc}
+\toprule
+ & In-family & Zero-shot & Cross-family \\
+\midrule
+\multicolumn{4}{l}{\textit{Standalone CER}}\\
+Character (221) & 41.2 \scriptsize[37.4, 44.8] & 43.4 \scriptsize[36.8, 50.0] & 59.9 \scriptsize[55.8, 64.0] \\
+Corpus BPE (1{,}003) & 46.1 \scriptsize[42.4, 49.9] & 49.0 \scriptsize[42.1, 55.6] & 65.2 \scriptsize[61.6, 69.0] \\
+General BPE (50{,}268) & 49.0 \scriptsize[45.3, 52.8] & 52.0 \scriptsize[46.0, 58.0] & 71.6 \scriptsize[67.9, 75.3] \\
+\midrule
+\multicolumn{4}{l}{\textit{Selection headroom}}\\
+All three & 7.7 \scriptsize[6.7, 8.7] & 7.2 \scriptsize[4.8, 11.0] & 3.8 \scriptsize[3.2, 4.3] \\
+Corpus + General & 7.0 \scriptsize[6.3, 7.8] & 6.7 \scriptsize[5.3, 8.3] & 2.9 \scriptsize[2.5, 3.3] \\
+Character + Corpus & 5.7 \scriptsize[4.9, 6.5] & 5.5 \scriptsize[3.4, 9.0] & 3.2 \scriptsize[2.7, 3.7] \\
+Character + General & 4.3 \scriptsize[3.6, 5.0] & 4.6 \scriptsize[2.5, 8.3] & 1.4 \scriptsize[1.1, 1.7] \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,451 @@
+{
+ "headroom_intervals": {
+  "in-family": {
+   "headroom": 0.2791439789024455,
+   "ci": [
+    0.2242336330272393,
+    0.3385409867703787
+   ],
+   "pages": 57
+  },
+  "zero-shot": {
+   "headroom": 0.2880815806246017,
+   "ci": [
+    0.24565072645691396,
+    0.3303264964936136
+   ],
+   "pages": 15
+  },
+  "cross-family": {
+   "headroom": 0.09152747335802294,
+   "ci": [
+    0.07339600432580849,
+    0.11749491762423024
+   ],
+   "pages": 20
+  },
+  "in-family minus cross-family": [
+   0.12411457561757218,
+   0.24789976431499255
+  ],
+  "zero-shot minus cross-family": [
+   0.1483420545951663,
+   0.242038563302688
+  ],
+  "in-family minus zero-shot": [
+   -0.07813458705422842,
+   0.06546187036664347
+  ]
+ },
+ "ctc_pick_decomposition": {
+  "picked": 0.1616618675442205,
+  "uniquely_exact": 0.0427807486631016,
+  "least_wrong": 0.11888111888111888
+ },
+ "disagreement_and_minority": {
+  "changed_lines": 1583,
+  "net_by_band": {
+   "minimum": {
+    "0.00-0.05": 269,
+    "0.05-0.10": 180,
+    "0.10-0.15": 110,
+    "0.15-0.25": -3,
+    "0.25-0.50": -3
+   },
+   "mean": {
+    "0.00-0.05": 122,
+    "0.05-0.10": 136,
+    "0.10-0.15": 74,
+    "0.15-0.25": 91,
+    "0.25-0.50": 92,
+    "0.50-9.00": 38
+   },
+   "maximum": {
+    "0.00-0.05": 54,
+    "0.05-0.10": 134,
+    "0.10-0.15": 78,
+    "0.15-0.25": 115,
+    "0.25-0.50": 137,
+    "0.50-9.00": 35
+   }
+  },
+  "minority": {
+   "lines": 764,
+   "share": 0.15713698066639242,
+   "kept_submitted": 0.36910994764397903,
+   "kept_column": 0.4109947643979058,
+   "AR-ADAPT": {
+    "lines": 341,
+    "kept_submitted": 0.6539589442815249,
+    "kept_column": 0.6480938416422287
+   },
+   "AR-CORPUS": {
+    "lines": 215,
+    "kept_submitted": 0.19069767441860466,
+    "kept_column": 0.3116279069767442
+   },
+   "CTC": {
+    "lines": 208,
+    "kept_submitted": 0.08653846153846154,
+    "kept_column": 0.125
+   },
+   "wrong_pair_agrees": {
+    "lines": 131,
+    "kept_submitted": 0.0,
+    "kept_column": 0.015267175572519083
+   }
+  }
+ },
+ "diacritic_control": {
+  "in-family / published": {
+   "best": 0.09434618243229366,
+   "headroom": 0.2791439789024455,
+   "joint": 0.613944878650761
+  },
+  "in-family / no_diacritics": {
+   "best": 0.083254451572303,
+   "headroom": 0.2977656816302787,
+   "joint": 0.5621143562320033
+  },
+  "zero-shot / published": {
+   "best": 0.09862342070526117,
+   "headroom": 0.2880815806246017,
+   "joint": 0.7732300884955752
+  },
+  "zero-shot / no_diacritics": {
+   "best": 0.09254103868676203,
+   "headroom": 0.2925311203319502,
+   "joint": 0.745575221238938
+  },
+  "cross-family / published": {
+   "best": 0.27166704309796114,
+   "headroom": 0.09152747335802294,
+   "joint": 0.9961330239752514
+  },
+  "cross-family / no_diacritics": {
+   "best": 0.23936795740768457,
+   "headroom": 0.12050022331397948,
+   "joint": 0.9930394431554525
+  }
+ },
+ "absent_characters": {
+  "rows": [
+   {
+    "char": "ṡ",
+    "czech": 245,
+    "mark": "U+0307",
+    "mark_in_training": 2091,
+    "mark_emitted": {
+     "AR-ADAPT": 71,
+     "AR-CORPUS": 34,
+     "CTC": 1
+    }
+   },
+   {
+    "char": "ż",
+    "czech": 240,
+    "mark": "U+0307",
+    "mark_in_training": 2091,
+    "mark_emitted": {
+     "AR-ADAPT": 71,
+     "AR-CORPUS": 34,
+     "CTC": 1
+    }
+   },
+   {
+    "char": "ḡ",
+    "czech": 115,
+    "mark": "U+0304",
+    "mark_in_training": 0,
+    "mark_emitted": {
+     "AR-ADAPT": 0,
+     "AR-CORPUS": 0,
+     "CTC": 0
+    }
+   },
+   {
+    "char": "ċ",
+    "czech": 98,
+    "mark": "U+0307",
+    "mark_in_training": 2091,
+    "mark_emitted": {
+     "AR-ADAPT": 71,
+     "AR-CORPUS": 34,
+     "CTC": 1
+    }
+   },
+   {
+    "char": "ý",
+    "czech": 35,
+    "mark": "U+0301",
+    "mark_in_training": 1616,
+    "mark_emitted": {
+     "AR-ADAPT": 6,
+     "AR-CORPUS": 5,
+     "CTC": 3
+    }
+   },
+   {
+    "char": "ē",
+    "czech": 13,
+    "mark": "U+0304",
+    "mark_in_training": 0,
+    "mark_emitted": {
+     "AR-ADAPT": 0,
+     "AR-CORPUS": 0,
+     "CTC": 0
+    }
+   },
+   {
+    "char": "ȳ",
+    "czech": 9,
+    "mark": "U+0304",
+    "mark_in_training": 0,
+    "mark_emitted": {
+     "AR-ADAPT": 0,
+     "AR-CORPUS": 0,
+     "CTC": 0
+    }
+   },
+   {
+    "char": "ō",
+    "czech": 5,
+    "mark": "U+0304",
+    "mark_in_training": 0,
+    "mark_emitted": {
+     "AR-ADAPT": 0,
+     "AR-CORPUS": 0,
+     "CTC": 0
+    }
+   },
+   {
+    "char": "ā",
+    "czech": 3,
+    "mark": "U+0304",
+    "mark_in_training": 0,
+    "mark_emitted": {
+     "AR-ADAPT": 0,
+     "AR-CORPUS": 0,
+     "CTC": 0
+    }
+   },
+   {
+    "char": "ī",
+    "czech": 2,
+    "mark": "U+0304",
+    "mark_in_training": 0,
+    "mark_emitted": {
+     "AR-ADAPT": 0,
+     "AR-CORPUS": 0,
+     "CTC": 0
+    }
+   },
+   {
+    "char": "´",
+    "czech": 1,
+    "mark": "U+00B4",
+    "mark_in_training": 0,
+    "mark_emitted": {
+     "AR-ADAPT": 0,
+     "AR-CORPUS": 0,
+     "CTC": 0
+    }
+   },
+   {
+    "char": "ấ",
+    "czech": 1,
+    "mark": "U+0302",
+    "mark_in_training": 3,
+    "mark_emitted": {
+     "AR-ADAPT": 0,
+     "AR-CORPUS": 0,
+     "CTC": 0
+    }
+   },
+   {
+    "char": "—",
+    "czech": 1,
+    "mark": "U+2014",
+    "mark_in_training": 0,
+    "mark_emitted": {
+     "AR-ADAPT": 0,
+     "AR-CORPUS": 0,
+     "CTC": 0
+    }
+   },
+   {
+    "char": "·",
+    "czech": 1,
+    "mark": "U+00B7",
+    "mark_in_training": 0,
+    "mark_emitted": {
+     "AR-ADAPT": 0,
+     "AR-CORPUS": 0,
+     "CTC": 0
+    }
+   }
+  ],
+  "n_absent": 14,
+  "occurrences": 769,
+  "unseen_combination": 619,
+  "unseen_component": 150,
+  "mark_training": {
+   "dot above": 2091,
+   "acute": 1616,
+   "macron": 0
+  },
+  "mark_emissions": {
+   "dot above": {
+    "AR-ADAPT": 71,
+    "AR-CORPUS": 34,
+    "CTC": 1
+   },
+   "acute": {
+    "AR-ADAPT": 6,
+    "AR-CORPUS": 5,
+    "CTC": 3
+   },
+   "macron": {
+    "AR-ADAPT": 0,
+    "AR-CORPUS": 0,
+    "CTC": 0
+   }
+  },
+  "outputs_always_nfd": {
+   "AR-ADAPT": true,
+   "AR-CORPUS": true,
+   "CTC": true
+  }
+ },
+ "low_support_contrast": {
+  "low": [
+   "w",
+   "k"
+  ],
+  "n_adequate": 19,
+  "letters": {
+   "w": {
+    "training_pct": 0.011685848327258226,
+    "error": 0.9175582127123977,
+    "ci": [
+     0.8772002939895471,
+     0.951850701587897
+    ]
+   },
+   "k": {
+    "training_pct": 0.02272759477821088,
+    "error": 0.8781942078364565,
+    "ci": [
+     0.8119069353778238,
+     0.9338588883463196
+    ]
+   },
+   "z": {
+    "training_pct": 0.35762376463560486,
+    "error": 0.4599906410856341,
+    "ci": [
+     0.41561449432693653,
+     0.5133046142374398
+    ]
+   },
+   "y": {
+    "training_pct": 0.40007927973951785,
+    "error": 0.07933081489476525,
+    "ci": [
+     0.054477678530825,
+     0.106095529431577
+    ]
+   }
+  },
+  "gap": 0.41820356675082243,
+  "gap_ci": [
+   0.32752094258461917,
+   0.4853017882932999
+  ]
+ },
+ "low_support_lines": {
+  "share_low": 0.9126063418406806,
+  "low": {
+   "lines": 1180,
+   "best": 0.2781765106121464,
+   "best_system": "CTC",
+   "headroom": 0.08844879280416613
+  },
+  "adequate": {
+   "lines": 113,
+   "best": 0.1772756206238065,
+   "best_system": "CTC",
+   "headroom": 0.16157989228007189
+  }
+ },
+ "coverage_partition": {
+  "french / corpus_only": {
+   "lines": 866,
+   "ar_corpus_picked": 0.22401847575057737,
+   "headroom": 0.3725388601036269
+  },
+  "french / neither": {
+   "lines": 1365,
+   "ar_corpus_picked": 0.15311355311355312,
+   "headroom": 0.40608108108108115
+  },
+  "latin / corpus_only": {
+   "lines": 1284,
+   "ar_corpus_picked": 0.22897196261682243,
+   "headroom": 0.28169269887395565
+  },
+  "latin / neither": {
+   "lines": 390,
+   "ar_corpus_picked": 0.17435897435897435,
+   "headroom": 0.12925804946336913
+  },
+  "spanish / corpus_only": {
+   "lines": 649,
+   "ar_corpus_picked": 0.27426810477657937,
+   "headroom": 0.2693409742120345
+  },
+  "spanish / neither": {
+   "lines": 308,
+   "ar_corpus_picked": 0.275974025974026,
+   "headroom": 0.37999999999999995
+  },
+  "four_way": {
+   "neither": 2057,
+   "corpus-only atomic": 2692,
+   "both": 107,
+   "general-only atomic": 6
+  }
+ },
+ "character_coerror_task_1": {
+  "observed": 0.026664714183018717,
+  "independent": 0.0004335045680433436,
+  "char_conditioned": 0.006979097553788178,
+  "ratio_indep": 61.50964983684478,
+  "ratio_cond": 3.8206535984792764,
+  "ratio_cond_ci": [
+   3.208370180841309,
+   4.480526023923064
+  ],
+  "system_error": {
+   "AR-ADAPT": 0.062401821134747994,
+   "AR-CORPUS": 0.07097499933438058,
+   "CTC": 0.09787933651055672
+  }
+ },
+ "character_coerror_task_3": {
+  "observed": 0.1522222487866689,
+  "independent": 0.015689830448719345,
+  "char_conditioned": 0.10441592467730282,
+  "ratio_indep": 9.701969010066248,
+  "ratio_cond": 1.4578451443791876,
+  "ratio_cond_ci": [
+   1.3663952028108568,
+   1.6066659518027009
+  ],
+  "system_error": {
+   "AR-ADAPT": 0.2604059578741005,
+   "AR-CORPUS": 0.25440504937002417,
+   "CTC": 0.2368326678939441
+  }
+ }
+}
