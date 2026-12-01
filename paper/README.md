@@ -21,7 +21,6 @@ A note on terms. The paper calls the best-of-N line-level selection bound the
 | `07-reviewer-analyses.ipynb` | §4 to §7 | camera-ready analyses on the submitted systems: headroom intervals, the 16.2% split, disagreement measures and the minority-correct test, orthography control, absent characters per recognizer, the low-support contrast, low-support lines, the coverage partition |
 | `08-selection-combiners.ipynb` | §7 | medoid and learned selection combiners, beyond voting |
 | `09-vocabulary-ablation.ipynb` | new section | scores the controlled output-vocabulary ablation (two decoder sizes) |
-| `10-paper-number-audit.ipynb` | all | strict audit: every number printed in the camera-ready paper (569 entries) against its recomputed value, at the printed precision |
 
 Notebooks 07 to 09 are thin wrappers around `reviewer.py`; each saves its
 numbers to `results/`. Notebook 06 calls the same functions again and asserts
